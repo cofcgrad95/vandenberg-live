@@ -16,7 +16,13 @@ All asset paths are relative so the app works under the `/vandenberg-live/` GitH
 
 A launch is labeled **SpaceX-listed** only when Launch Library cites an official SpaceX mission page and a precise window. **Tentative** covers TBC/TBD/NET dates and anything without an official page. Launches can still slip or scrub. Month, quarter, and year NET placeholders are shown as “NET December 2026”, never as a fake clock time.
 
-Times are America/Los_Angeles with a PST or PDT label. Lighting (day / twilight / night) is computed for the pad at window open. Visibility from Rosamond, CA is never promised.
+Times are America/Los_Angeles with a PST or PDT label. Lighting (day / twilight / night) is computed for the pad at window open. A **Rosamond / Moorpark** toggle (default Rosamond, saved in `localStorage`) updates the viewing-direction and distance note to Vandenberg SLC-4E. Visibility is never promised.
+
+- Default: https://cofcgrad95.github.io/vandenberg-live/
+- Moorpark link: https://cofcgrad95.github.io/vandenberg-live/?loc=moorpark
+- Rosamond link: https://cofcgrad95.github.io/vandenberg-live/?loc=rosamond
+
+Great-circle figures used in the notes (from the town to SLC-4E at 34.632°N, 120.611°W): Rosamond (34.864°N, 118.163°W) about 140 miles looking west (bearing 264°); Moorpark (34.286°N, 118.882°W) about 101 miles looking west / northwest (bearing 284°). A `?loc=` URL sets and saves that viewing location.
 
 ## Add to an iPhone Home Screen
 

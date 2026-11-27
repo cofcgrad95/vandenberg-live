@@ -1,7 +1,7 @@
 {
   "name": "VAFB Live",
   "short_name": "VAFB Live",
-  "description": "Live SpaceX launch dashboard for Vandenberg Space Force Base (SLC-4E). Times in Pacific Time. Visibility from Rosamond is never guaranteed.",
+  "description": "Live SpaceX launch dashboard for Vandenberg Space Force Base (SLC-4E). Times in Pacific Time. Viewing notes for Rosamond or Moorpark; visibility is never guaranteed.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

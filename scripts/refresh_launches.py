@@ -367,7 +367,7 @@ def main() -> int:
             "Times are stored in UTC and displayed in America/Los_Angeles with a PST or PDT label.",
             "SpaceX-listed means Launch Library cites an official SpaceX mission page and a precise window; launches can still slip or scrub.",
             "Tentative / NET dates with day, month, quarter, or year precision are not shown as exact clock times.",
-            "Visibility from Rosamond, CA is never promised.",
+            "Visibility from Rosamond or Moorpark, CA is never promised.",
         ],
         "upcoming": upcoming,
         "recent": recent,

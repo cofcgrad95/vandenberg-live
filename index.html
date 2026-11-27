@@ -10,7 +10,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="VAFB Live" />
   <meta name="application-name" content="VAFB Live" />
-  <meta name="description" content="Live SpaceX launch dashboard for Vandenberg Space Force Base. Times in Pacific Time. Visibility from Rosamond is never guaranteed." />
+  <meta name="description" content="Live SpaceX launch dashboard for Vandenberg Space Force Base. Times in Pacific Time. Viewing notes for Rosamond or Moorpark; visibility is never guaranteed." />
   <title>VAFB Live</title>
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
@@ -286,6 +286,23 @@
       border-color: var(--cyan);
       color: var(--text);
     }
+    .view-seg {
+      align-items: stretch;
+    }
+    .seg-label {
+      display: flex;
+      align-items: center;
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--faint);
+      white-space: nowrap;
+      padding: 0 2px;
+    }
+    .view-seg button {
+      flex: 1 1 0;
+      min-height: 40px;
+    }
     .count-down {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -446,6 +463,11 @@
         <button type="button" id="kindUpcoming" aria-pressed="true">Upcoming</button>
         <button type="button" id="kindRecent" aria-pressed="false">Recent</button>
       </div>
+      <div class="seg view-seg" role="group" aria-label="Viewing location">
+        <span class="seg-label">View from</span>
+        <button type="button" id="locRosamond" aria-pressed="true">Rosamond</button>
+        <button type="button" id="locMoorpark" aria-pressed="false">Moorpark</button>
+      </div>
     </div>
 
     <p class="notice" id="banner" hidden></p>
@@ -466,7 +488,7 @@
       A <strong>SpaceX-listed</strong> badge means The Space Devs Launch Library 2 cites an official SpaceX mission page and a precise window; launches can still slip or scrub.
       <strong>Tentative</strong> covers TBC, TBD, and NET dates, and anything without an official page.
       NET month, quarter, or year placeholders are never shown as a clock time.
-      Lighting is computed for the pad at window open. From Rosamond, look west / southwest toward Vandenberg — visibility is never promised.
+      Lighting is computed for the pad at window open. <span id="footerViewNote">From Rosamond, look west toward Vandenberg (about 140 miles) — visibility is never promised.</span>
       Data: <a href="https://ll.thespacedevs.com/2.2.0/" target="_blank" rel="noopener">Launch Library 2</a>
       and official pages at <a href="https://www.spacex.com/launches/" target="_blank" rel="noopener">spacex.com/launches</a>.
       A snapshot in this app is refreshed hourly by GitHub Actions; Refresh also tries a live Library fetch (and backs off if that feed is rate-limited).
@@ -480,6 +502,14 @@
 
     var TZ = "America/Los_Angeles";
     var VAFB = { lat: 34.632, lon: -120.611 };
+    /* Great-circle to SLC-4E (34.632°N, 120.611°W), mean Earth radius 6371.0088 km.
+       Rosamond (34.864°N, 118.163°W): 139.90 mi, initial bearing 264.1° (west).
+       Moorpark (34.286°N, 118.882°W): 101.36 mi, initial bearing 284.1° (west / northwest). */
+    var VIEW_LS_KEY = "vafbLive.viewFrom";
+    var VIEW_LOCS = {
+      rosamond: { id: "rosamond", name: "Rosamond", miles: 140, bearing: 264, direction: "west" },
+      moorpark: { id: "moorpark", name: "Moorpark", miles: 101, bearing: 284, direction: "west / northwest" }
+    };
     var LOCAL_JSON = "data/launches.json";
     var LL = "https://ll.thespacedevs.com/2.2.0";
     var SPACEX_ID = 121;
@@ -494,7 +524,8 @@
       message: "",
       messageError: false,
       openIds: {},
-      loading: false
+      loading: false,
+      viewFrom: "rosamond"
     };
 
     var els = {
@@ -511,8 +542,68 @@
       siteVandenberg: document.getElementById("siteVandenberg"),
       siteAll: document.getElementById("siteAll"),
       kindUpcoming: document.getElementById("kindUpcoming"),
-      kindRecent: document.getElementById("kindRecent")
+      kindRecent: document.getElementById("kindRecent"),
+      locRosamond: document.getElementById("locRosamond"),
+      locMoorpark: document.getElementById("locMoorpark"),
+      footerViewNote: document.getElementById("footerViewNote")
     };
+
+    function parseViewFrom(raw) {
+      if (!raw) return null;
+      raw = String(raw).toLowerCase().trim();
+      if (raw === "moorpark") return "moorpark";
+      if (raw === "rosamond") return "rosamond";
+      return null;
+    }
+
+    function viewLoc() {
+      return VIEW_LOCS[state.viewFrom] || VIEW_LOCS.rosamond;
+    }
+
+    function viewTowardNote() {
+      var loc = viewLoc();
+      return "From " + loc.name + ", look " + loc.direction + " toward Vandenberg (about " + loc.miles + " miles). Visibility is never guaranteed.";
+    }
+
+    function viewCardNote() {
+      var loc = viewLoc();
+      return "Look " + loc.direction + " toward Vandenberg, about " + loc.miles + " miles. A plume is not promised.";
+    }
+
+    function viewOtherSiteNote() {
+      return "This is not a Vandenberg launch. Visibility from " + viewLoc().name + " is not expected and is never promised.";
+    }
+
+    function viewFooterNote() {
+      var loc = viewLoc();
+      return "From " + loc.name + ", look " + loc.direction + " toward Vandenberg (about " + loc.miles + " miles) — visibility is never promised.";
+    }
+
+    function persistViewFrom(id, updateUrl) {
+      state.viewFrom = VIEW_LOCS[id] ? id : "rosamond";
+      try { localStorage.setItem(VIEW_LS_KEY, state.viewFrom); } catch (err) {}
+      if (updateUrl && window.history && history.replaceState) {
+        try {
+          var url = new URL(window.location.href);
+          url.searchParams.set("loc", state.viewFrom);
+          history.replaceState(null, "", url.pathname + url.search + url.hash);
+        } catch (err) {}
+      }
+    }
+
+    function initViewFrom() {
+      var fromQuery = null;
+      try {
+        fromQuery = parseViewFrom(new URLSearchParams(window.location.search).get("loc"));
+      } catch (err) {}
+      if (fromQuery) {
+        persistViewFrom(fromQuery, false);
+        return;
+      }
+      var stored = null;
+      try { stored = parseViewFrom(localStorage.getItem(VIEW_LS_KEY)); } catch (err) {}
+      state.viewFrom = stored || "rosamond";
+    }
 
     function pad2(n) { return n < 10 ? "0" + n : String(n); }
 
@@ -773,9 +864,7 @@
       }
       links += '<a class="quiet" href="https://www.spacex.com/launches/" target="_blank" rel="noopener">All official launches</a>';
 
-      var viewNote = row.site === "vandenberg"
-        ? "From Rosamond, look west / southwest toward Vandenberg. Visibility is never guaranteed."
-        : "This is not a Vandenberg launch. Visibility from Rosamond is not expected and is never promised.";
+      var viewNote = row.site === "vandenberg" ? viewTowardNote() : viewOtherSiteNote();
 
       hero.innerHTML =
         '<div class="panel">' +
@@ -854,9 +943,9 @@
       if (row.orbit) details += detail("Orbit", row.orbit);
       if (row.mission_type) details += detail("Mission type", row.mission_type);
       if (row.description) details += detail("About", row.description);
-      if (light) details += detail("Lighting", light.label + ". Lighting only — visibility from Rosamond is never guaranteed.");
+      if (light) details += detail("Lighting", light.label + ". Lighting only — visibility from " + viewLoc().name + " is never guaranteed.");
       if (row.site === "vandenberg") {
-        details += detail("From Rosamond", "Look west / southwest toward Vandenberg. A plume is not promised from 130 miles inland.");
+        details += detail("From " + viewLoc().name, viewCardNote());
       }
       if (watch) details += '<dt>Official page</dt><dd><a href="' + escapeHtml(watch) + '" target="_blank" rel="noopener">' + escapeHtml(watch.replace("https://", "")) + "</a></dd>";
       return (
@@ -930,6 +1019,9 @@
       els.siteAll.setAttribute("aria-pressed", state.site === "all" ? "true" : "false");
       els.kindUpcoming.setAttribute("aria-pressed", state.kind === "upcoming" ? "true" : "false");
       els.kindRecent.setAttribute("aria-pressed", state.kind === "recent" ? "true" : "false");
+      els.locRosamond.setAttribute("aria-pressed", state.viewFrom === "rosamond" ? "true" : "false");
+      els.locMoorpark.setAttribute("aria-pressed", state.viewFrom === "moorpark" ? "true" : "false");
+      if (els.footerViewNote) els.footerViewNote.textContent = viewFooterNote();
       renderList();
       renderMeta();
     }
@@ -1182,6 +1274,8 @@
     els.siteAll.addEventListener("click", function () { state.site = "all"; renderAll(); });
     els.kindUpcoming.addEventListener("click", function () { state.kind = "upcoming"; renderAll(); });
     els.kindRecent.addEventListener("click", function () { state.kind = "recent"; renderAll(); });
+    els.locRosamond.addEventListener("click", function () { persistViewFrom("rosamond", true); renderAll(); });
+    els.locMoorpark.addEventListener("click", function () { persistViewFrom("moorpark", true); renderAll(); });
     els.launchList.addEventListener("click", function (ev) {
       var btn = ev.target.closest(".ex-card");
       if (!btn) return;
@@ -1193,6 +1287,7 @@
       btn.setAttribute("aria-expanded", state.openIds[id] ? "true" : "false");
     });
 
+    initViewFrom();
     renderClock();
     setInterval(function () {
       renderClock();

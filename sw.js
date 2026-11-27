@@ -1,7 +1,7 @@
 /* VAFB Live app-shell service worker.
    Caches only same-origin static files. Never caches launch JSON
    or third-party Launch Library / SpaceX API responses. */
-var CACHE_NAME = "vandenberg-live-shell-v1";
+var CACHE_NAME = "vandenberg-live-shell-v2";
 var SHELL_URLS = [
   "./",
   "./index.html",
