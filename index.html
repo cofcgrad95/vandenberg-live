@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#03070b" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="VAFB Live" />
+  <meta name="application-name" content="VAFB Live" />
+  <meta name="description" content="Live SpaceX launch dashboard for Vandenberg Space Force Base. Times in Pacific Time. Visibility from Rosamond is never guaranteed." />
+  <title>VAFB Live</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+  <style>
+    :root {
+      --bg0: #03070b;
+      --bg1: #07131c;
+      --bg2: #0b1a24;
+      --line: rgba(0, 220, 255, 0.12);
+      --cyan: #00f0ff;
+      --cyan-dim: rgba(0, 240, 255, 0.55);
+      --mint: #3effc5;
+      --red: #ff4d6d;
+      --amber: #ffb000;
+      --text: #e8fbff;
+      --muted: rgba(180, 220, 230, 0.7);
+      --faint: rgba(170, 220, 230, 0.45);
+      --card: rgba(7, 20, 29, 0.92);
+      --mono: ui-monospace, "SFMono-Regular", "Menlo", "Cascadia Code", "Consolas", monospace;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      min-height: 100dvh;
+      background:
+        radial-gradient(1200px 700px at 10% -10%, rgba(0, 80, 110, 0.28), transparent 50%),
+        radial-gradient(900px 600px at 110% 0%, rgba(80, 0, 60, 0.16), transparent 45%),
+        var(--bg0);
+      color: var(--text);
+      font-family: var(--mono);
+      -webkit-font-smoothing: antialiased;
+      -webkit-tap-highlight-color: transparent;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        linear-gradient(var(--line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--line) 1px, transparent 1px);
+      background-size: 28px 28px;
+      mask-image: radial-gradient(ellipse at center, #000 40%, transparent 85%);
+      opacity: 0.35;
+      z-index: 0;
+    }
+    .wrap {
+      position: relative;
+      z-index: 1;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding-top: max(14px, env(safe-area-inset-top, 0px));
+      padding-right: max(14px, env(safe-area-inset-right, 0px));
+      padding-bottom: max(28px, env(safe-area-inset-bottom, 0px));
+      padding-left: max(14px, env(safe-area-inset-left, 0px));
+    }
+    header.top {
+      display: flex;
+      flex-direction: column;
+      flex-wrap: wrap;
+      justify-content: flex-start;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--line);
+    }
+    .eyebrow {
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      font-size: 11px;
+      color: var(--cyan);
+      margin-bottom: 6px;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(18px, 5.6vw, 22px);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .clock {
+      text-align: left;
+      font-size: 13px;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+    }
+    .clock .now {
+      display: block;
+      color: var(--text);
+      font-size: 16px;
+      margin-top: 4px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid rgba(0, 240, 255, 0.35);
+      color: var(--cyan);
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    .badge.warn {
+      border-color: rgba(255, 176, 0, 0.45);
+      color: var(--amber);
+    }
+    .badge.ok {
+      border-color: rgba(62, 255, 197, 0.45);
+      color: var(--mint);
+    }
+    .badge.bad {
+      border-color: rgba(255, 77, 109, 0.45);
+      color: var(--red);
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .panel {
+      background: var(--card);
+      border: 1px solid rgba(0, 220, 255, 0.18);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      position: relative;
+      box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.4), 0 0 40px rgba(0, 200, 255, 0.04);
+    }
+    .panel::before, .panel::after {
+      content: "";
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      border: 1.5px solid rgba(0, 230, 255, 0.45);
+      pointer-events: none;
+    }
+    .panel::before { top: 7px; left: 7px; border-right: 0; border-bottom: 0; }
+    .panel::after { bottom: 7px; right: 7px; border-left: 0; border-top: 0; }
+    .avg-label {
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--cyan-dim);
+    }
+    .avg-num {
+      font-size: clamp(28px, 10vw, 52px);
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      line-height: 1.1;
+      margin: 8px 0 6px;
+      font-variant-numeric: tabular-nums;
+    }
+    .metrics {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px 16px;
+      margin-top: 8px;
+    }
+    .metric dt {
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--faint);
+      margin: 0 0 4px;
+    }
+    .metric dd {
+      margin: 0;
+      font-size: 16px;
+      font-variant-numeric: tabular-nums;
+    }
+    .metric dd small { display: block; font-size: 11px; color: var(--muted); font-weight: 400; }
+    .section-h {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin: 8px 0 10px;
+    }
+    .section-h h2 {
+      margin: 0;
+      font-size: 13px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--cyan);
+    }
+    .section-h p { margin: 0; font-size: 11px; color: var(--faint); }
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 10px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #3a4a52;
+      box-shadow: 0 0 0 0 rgba(0, 240, 255, 0.0);
+    }
+    .st-live .dot { background: var(--mint); box-shadow: 0 0 8px var(--mint); animation: pulse 1.8s ease-out infinite; }
+    .st-live { color: var(--mint); }
+    .st-connecting .dot { background: var(--amber); }
+    .st-connecting { color: var(--amber); }
+    .st-stale .dot { background: var(--amber); }
+    .st-stale { color: var(--amber); }
+    .st-unavailable .dot { background: var(--red); }
+    .st-unavailable { color: var(--red); }
+    button {
+      font-family: var(--mono);
+      background: rgba(0, 240, 255, 0.1);
+      color: var(--cyan);
+      border: 1px solid rgba(0, 240, 255, 0.4);
+      border-radius: 8px;
+      padding: 8px 14px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      font-size: 11px;
+      cursor: pointer;
+    }
+    button:hover { background: rgba(0, 240, 255, 0.2); }
+    button.quiet { border-color: rgba(170, 220, 230, 0.25); color: var(--muted); background: transparent; }
+    button:disabled { opacity: 0.55; cursor: default; }
+    footer {
+      margin-top: 22px;
+      color: var(--faint);
+      font-size: 11px;
+      line-height: 1.55;
+    }
+    footer strong { color: var(--muted); font-weight: 600; }
+    footer a { color: var(--cyan); text-decoration: none; }
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(62, 255, 197, 0.55); }
+      70% { box-shadow: 0 0 0 7px rgba(62, 255, 197, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(62, 255, 197, 0); }
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-top: 10px;
+    }
+    .filters {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .seg {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .seg button {
+      flex: 1 1 auto;
+      min-height: 40px;
+    }
+    .seg button[aria-pressed="true"] {
+      background: rgba(0, 240, 255, 0.22);
+      border-color: var(--cyan);
+      color: var(--text);
+    }
+    .count-down {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin: 10px 0 12px;
+    }
+    .cd-box {
+      background: #050b12;
+      border: 1px solid rgba(0, 220, 255, 0.22);
+      border-radius: 10px;
+      padding: 8px 4px 6px;
+      text-align: center;
+    }
+    .cd-box .n {
+      font-size: clamp(22px, 7vw, 36px);
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.1;
+    }
+    .cd-box .l {
+      display: block;
+      margin-top: 4px;
+      font-size: 9px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--faint);
+    }
+    .hero-title {
+      margin: 4px 0 2px;
+      font-size: clamp(22px, 6.4vw, 34px);
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+    .hero-sub { font-size: 13px; color: var(--muted); margin-bottom: 8px; }
+    .hero-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .hero-links a, .hero-links button { text-align: center; }
+    .launch-list { display: grid; grid-template-columns: 1fr; gap: 10px; margin-bottom: 16px; }
+    .ex-card {
+      background: var(--card);
+      border: 1px solid rgba(0, 220, 255, 0.16);
+      border-radius: 12px;
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      width: 100%;
+      text-align: left;
+      color: inherit;
+      letter-spacing: normal;
+      text-transform: none;
+      font-size: inherit;
+      cursor: pointer;
+    }
+    .ex-card:hover { background: rgba(0, 240, 255, 0.06); }
+    .ex-head, .ex-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .ex-name {
+      font-size: 16px;
+      letter-spacing: 0.04em;
+      font-weight: 600;
+      color: var(--text);
+      text-transform: none;
+    }
+    .ex-time { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; margin: 4px 0 2px; }
+    .ex-sub { font-size: 11px; color: var(--muted); }
+    .ex-detail {
+      display: none;
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.55;
+      text-transform: none;
+      letter-spacing: normal;
+    }
+    .ex-card.open .ex-detail { display: block; }
+    .ex-detail dt {
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--faint);
+      margin: 8px 0 2px;
+    }
+    .ex-detail dd { margin: 0 0 4px; color: var(--text); }
+    .notice {
+      font-size: 12px;
+      color: var(--muted);
+      margin: 0 0 12px;
+      line-height: 1.5;
+    }
+    .notice.error { color: var(--red); }
+    .empty {
+      padding: 18px 8px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .net-break {
+      grid-column: 1 / -1;
+      margin-top: 6px;
+    }
+    .meta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    @media (min-width: 560px) {
+      .metrics { grid-template-columns: 1fr 1fr; }
+      .launch-list { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (min-width: 980px) {
+      header.top {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-end;
+        gap: 16px;
+      }
+      .clock { text-align: right; }
+      .hero { grid-template-columns: 1.4fr 1fr; gap: 16px; }
+      .launch-list { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .st-live .dot { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <div>
+        <div class="eyebrow">Signal // Vandenberg SFB</div>
+        <h1>VAFB Launch Grid</h1>
+        <div class="header-actions">
+          <span class="badge" id="feedBadge">Loading schedule</span>
+          <span class="status st-connecting" id="feedStatus"><span class="dot"></span><span id="feedStatusLabel">Connecting</span></span>
+          <button type="button" id="refreshBtn">Refresh</button>
+        </div>
+      </div>
+      <div class="clock">
+        Pacific Time
+        <span class="now" id="clock">—</span>
+      </div>
+    </header>
+
+    <div class="filters" role="region" aria-label="Launch filters">
+      <div class="seg" role="group" aria-label="Launch site">
+        <button type="button" id="siteVandenberg" aria-pressed="true">Vandenberg</button>
+        <button type="button" id="siteAll" aria-pressed="false">All SpaceX</button>
+      </div>
+      <div class="seg" role="group" aria-label="Upcoming or recent">
+        <button type="button" id="kindUpcoming" aria-pressed="true">Upcoming</button>
+        <button type="button" id="kindRecent" aria-pressed="false">Recent</button>
+      </div>
+    </div>
+
+    <p class="notice" id="banner" hidden></p>
+
+    <div class="hero" id="hero" hidden></div>
+
+    <div class="meta-row">
+      <div class="section-h" style="margin:0;flex:1;">
+        <h2 id="listTitle">Upcoming Vandenberg</h2>
+        <p id="listCaption">Windows in Pacific Time</p>
+      </div>
+    </div>
+    <div class="launch-list" id="launchList"></div>
+
+    <footer>
+      <strong>Schedule only — not a viewing guarantee.</strong>
+      Times are America/Los_Angeles with a PST or PDT label.
+      A <strong>SpaceX-listed</strong> badge means The Space Devs Launch Library 2 cites an official SpaceX mission page and a precise window; launches can still slip or scrub.
+      <strong>Tentative</strong> covers TBC, TBD, and NET dates, and anything without an official page.
+      NET month, quarter, or year placeholders are never shown as a clock time.
+      Lighting is computed for the pad at window open. From Rosamond, look west / southwest toward Vandenberg — visibility is never promised.
+      Data: <a href="https://ll.thespacedevs.com/2.2.0/" target="_blank" rel="noopener">Launch Library 2</a>
+      and official pages at <a href="https://www.spacex.com/launches/" target="_blank" rel="noopener">spacex.com/launches</a>.
+      A snapshot in this app is refreshed hourly by GitHub Actions; Refresh also tries a live Library fetch (and backs off if that feed is rate-limited).
+      On iPhone, open this page in Safari, tap Share, then Add to Home Screen.
+    </footer>
+  </div>
+
+  <script>
+  (function () {
+    "use strict";
+
+    var TZ = "America/Los_Angeles";
+    var VAFB = { lat: 34.632, lon: -120.611 };
+    var LOCAL_JSON = "data/launches.json";
+    var LL = "https://ll.thespacedevs.com/2.2.0";
+    var SPACEX_ID = 121;
+    var PRECISE = { second: 1, minute: 1, hour: 1, seconds: 1, minutes: 1, hours: 1 };
+
+    var state = {
+      site: "vandenberg",
+      kind: "upcoming",
+      payload: null,
+      source: "cache",
+      updatedAt: null,
+      message: "",
+      messageError: false,
+      openIds: {},
+      loading: false
+    };
+
+    var els = {
+      clock: document.getElementById("clock"),
+      feedBadge: document.getElementById("feedBadge"),
+      feedStatus: document.getElementById("feedStatus"),
+      feedStatusLabel: document.getElementById("feedStatusLabel"),
+      refreshBtn: document.getElementById("refreshBtn"),
+      banner: document.getElementById("banner"),
+      hero: document.getElementById("hero"),
+      listTitle: document.getElementById("listTitle"),
+      listCaption: document.getElementById("listCaption"),
+      launchList: document.getElementById("launchList"),
+      siteVandenberg: document.getElementById("siteVandenberg"),
+      siteAll: document.getElementById("siteAll"),
+      kindUpcoming: document.getElementById("kindUpcoming"),
+      kindRecent: document.getElementById("kindRecent")
+    };
+
+    function pad2(n) { return n < 10 ? "0" + n : String(n); }
+
+    function asDate(iso) {
+      if (!iso) return null;
+      var d = new Date(iso);
+      return isNaN(d.getTime()) ? null : d;
+    }
+
+    function zonedParts(date) {
+      var fmt = new Intl.DateTimeFormat("en-US", {
+        timeZone: TZ,
+        weekday: "short",
+        month: "short",
+        day: "numeric",
+        year: "numeric",
+        hour: "numeric",
+        minute: "2-digit",
+        second: "2-digit",
+        hour12: true,
+        timeZoneName: "short"
+      });
+      var map = {};
+      fmt.formatToParts(date).forEach(function (p) { map[p.type] = p.value; });
+      return map;
+    }
+
+    function zoneLabel(date) {
+      var p = zonedParts(date);
+      return p.timeZoneName || "PT";
+    }
+
+    function formatClock(date) {
+      var p = zonedParts(date);
+      return p.weekday + " " + p.month + " " + p.day + ", " + p.hour + ":" + p.minute + ":" + p.second + " " + p.timeZoneName;
+    }
+
+    function formatWhen(date, opts) {
+      opts = opts || {};
+      var p = zonedParts(date);
+      var time = p.hour + ":" + p.minute + " " + ((p.dayPeriod || "") + "").toUpperCase();
+      var day = p.weekday + " " + p.month + " " + p.day;
+      if (opts.withYear) day += ", " + p.year;
+      if (opts.timeOnly) return time + " " + p.timeZoneName;
+      return day + ", " + time + " " + p.timeZoneName;
+    }
+
+    function samePtDay(a, b) {
+      var pa = zonedParts(a), pb = zonedParts(b);
+      return pa.year === pb.year && pa.month === pb.month && pa.day === pb.day;
+    }
+
+    function formatWindow(row) {
+      if (!row.precise) return formatNet(row);
+      var start = asDate(row.window_start || row.net);
+      var end = asDate(row.window_end);
+      if (!start) return "Time not listed";
+      if (!end || end.getTime() <= start.getTime()) return formatWhen(start);
+      var ps = zonedParts(start);
+      var pe = zonedParts(end);
+      var startTime = ps.hour + ":" + ps.minute + " " + ((ps.dayPeriod || "") + "").toUpperCase();
+      var endTime = pe.hour + ":" + pe.minute + " " + ((pe.dayPeriod || "") + "").toUpperCase();
+      if (samePtDay(start, end)) {
+        return ps.weekday + " " + ps.month + " " + ps.day + ", " + startTime + " – " + endTime + " " + ps.timeZoneName;
+      }
+      return ps.weekday + " " + ps.month + " " + ps.day + ", " + startTime + " " + ps.timeZoneName +
+        " – " + pe.weekday + " " + pe.month + " " + pe.day + ", " + endTime + " " + pe.timeZoneName;
+    }
+
+    function formatNet(row) {
+      var prec = (row.precision || row.precision_abbrev || "").toLowerCase();
+      var net = asDate(row.net);
+      if (!net) return "NET TBA";
+      var year = new Intl.DateTimeFormat("en-US", { timeZone: "UTC", year: "numeric" }).format(net);
+      var month = new Intl.DateTimeFormat("en-US", { timeZone: "UTC", month: "long", year: "numeric" }).format(net);
+      if (prec.indexOf("year") === 0 && prec.indexOf("half") === -1) return "NET " + year;
+      if (prec.indexOf("quarter") !== -1) {
+        var q = (prec.match(/quarter\s*([1-4])/) || prec.match(/\bq([1-4])\b/) || [])[1];
+        if (!q) {
+          var utcMonth = Number(new Intl.DateTimeFormat("en-US", { timeZone: "UTC", month: "numeric" }).format(net));
+          q = String(Math.floor((utcMonth - 1) / 3) + 1);
+        }
+        return "NET Q" + q + " " + year;
+      }
+      if (prec.indexOf("half") !== -1) {
+        var utcMonth2 = Number(new Intl.DateTimeFormat("en-US", { timeZone: "UTC", month: "numeric" }).format(net));
+        return "NET H" + (utcMonth2 <= 6 ? "1" : "2") + " " + year;
+      }
+      if (prec.indexOf("month") !== -1) return "NET " + month;
+      if (prec.indexOf("day") !== -1) {
+        var p = new Intl.DateTimeFormat("en-US", { timeZone: TZ, weekday: "short", month: "short", day: "numeric", year: "numeric" }).format(net);
+        return "NET " + p;
+      }
+      return "NET " + month;
+    }
+
+    function sunAltitude(date, latDeg, lonDeg) {
+      var rad = Math.PI / 180;
+      var lat = latDeg * rad;
+      var start = Date.UTC(date.getUTCFullYear(), 0, 0);
+      var day = (date.getTime() - start) / 86400000;
+      var hour = date.getUTCHours() + date.getUTCMinutes() / 60 + date.getUTCSeconds() / 3600;
+      var gamma = 2 * Math.PI / 365 * (day - 1 + (hour - 12) / 24);
+      var eqTime = 229.18 * (0.000075 + 0.001868 * Math.cos(gamma) - 0.032077 * Math.sin(gamma)
+        - 0.014615 * Math.cos(2 * gamma) - 0.040849 * Math.sin(2 * gamma));
+      var decl = 0.006918 - 0.399912 * Math.cos(gamma) + 0.070257 * Math.sin(gamma)
+        - 0.006758 * Math.cos(2 * gamma) + 0.000907 * Math.sin(2 * gamma)
+        - 0.002697 * Math.cos(3 * gamma) + 0.00148 * Math.sin(3 * gamma);
+      var timeOffset = eqTime + 4 * lonDeg;
+      var trueSolar = (hour * 60 + timeOffset + 1440) % 1440;
+      var ha = trueSolar / 4 < 0 ? trueSolar / 4 + 180 : trueSolar / 4 - 180;
+      var zenithCos = Math.sin(lat) * Math.sin(decl) + Math.cos(lat) * Math.cos(decl) * Math.cos(ha * rad);
+      zenithCos = Math.min(1, Math.max(-1, zenithCos));
+      return 90 - (Math.acos(zenithCos) / rad);
+    }
+
+    function lightingFor(row) {
+      if (!row.precise) return null;
+      var start = asDate(row.window_start || row.net);
+      if (!start) return null;
+      var lat = parseFloat(row.pad_latitude);
+      var lon = parseFloat(row.pad_longitude);
+      if (isNaN(lat) || isNaN(lon)) {
+        if (row.site === "vandenberg") { lat = VAFB.lat; lon = VAFB.lon; }
+        else return null;
+      }
+      var alt = sunAltitude(start, lat, lon);
+      var label, key;
+      if (alt >= 0) { key = "day"; label = "Daytime window"; }
+      else if (alt >= -6) { key = "civil"; label = "Civil twilight"; }
+      else if (alt >= -12) { key = "nautical"; label = "Nautical twilight"; }
+      else if (alt >= -18) { key = "astro"; label = "Astronomical twilight"; }
+      else { key = "night"; label = "Night window"; }
+      return { key: key, label: label, altitude: alt };
+    }
+
+    function remainingParts(ms) {
+      if (ms < 0) ms = 0;
+      var total = Math.floor(ms / 1000);
+      var days = Math.floor(total / 86400);
+      var hours = Math.floor((total % 86400) / 3600);
+      var mins = Math.floor((total % 3600) / 60);
+      var secs = total % 60;
+      return { days: days, hours: hours, mins: mins, secs: secs };
+    }
+
+    function escapeHtml(s) {
+      return String(s == null ? "" : s)
+        .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    }
+
+    function missionPage(row) {
+      return row.spacex_url || null;
+    }
+
+    function siteLabel(row) {
+      if (row.pad_abbrev && row.site_name) return row.pad_abbrev + " · " + row.site_name;
+      return row.pad_abbrev || row.pad || row.site_name || "Pad TBA";
+    }
+
+    function boosterLine(row) {
+      if (!row.booster) return null;
+      var flight = row.booster_flights;
+      if (typeof flight === "number") {
+        return row.booster + " (" + flight + " previous flight" + (flight === 1 ? "" : "s") + ")";
+      }
+      return row.booster;
+    }
+
+    function confirmationClass(row) {
+      if (row.kind === "recent") {
+        var st = (row.status_abbrev || row.status || "").toLowerCase();
+        if (st.indexOf("success") !== -1) return "ok";
+        if (st.indexOf("fail") !== -1) return "bad";
+        return "warn";
+      }
+      return row.confirmed ? "ok" : "warn";
+    }
+
+    function confirmationText(row) {
+      if (row.kind === "recent") return row.status || row.status_abbrev || "Result listed";
+      return row.confirmation_label || (row.confirmed ? "SpaceX-listed" : "Tentative");
+    }
+
+    function filteredRows() {
+      if (!state.payload) return [];
+      var rows = state.kind === "recent" ? (state.payload.recent || []) : (state.payload.upcoming || []);
+      if (state.site === "vandenberg") {
+        rows = rows.filter(function (r) { return r.site === "vandenberg"; });
+      }
+      return rows;
+    }
+
+    function nextHero(rows) {
+      if (state.kind !== "upcoming") return null;
+      for (var i = 0; i < rows.length; i++) {
+        if (rows[i].precise) return rows[i];
+      }
+      return rows[0] || null;
+    }
+
+    function splitLists(rows) {
+      var dated = [], net = [];
+      rows.forEach(function (r) {
+        if (r.precise || state.kind === "recent") dated.push(r);
+        else net.push(r);
+      });
+      return { dated: dated, net: net };
+    }
+
+    function setStatus(kind, label, badge) {
+      els.feedStatus.className = "status " + kind;
+      els.feedStatusLabel.textContent = label;
+      if (badge) els.feedBadge.textContent = badge;
+    }
+
+    function renderClock() {
+      els.clock.textContent = formatClock(new Date());
+    }
+
+    function renderHero(row) {
+      var hero = els.hero;
+      if (!row) {
+        hero.hidden = true;
+        hero.innerHTML = "";
+        return;
+      }
+      hero.hidden = false;
+      var light = lightingFor(row);
+      var start = asDate(row.window_start || row.net);
+      var end = asDate(row.window_end);
+      var now = new Date();
+      var countHtml;
+      if (!row.precise || !start) {
+        countHtml = '<div class="avg-num" id="heroCount">' + escapeHtml(formatNet(row)) + '</div>' +
+          '<div class="hero-sub">No precise countdown until a window is published.</div>';
+      } else {
+        var phase, target;
+        if (now < start) { phase = "to window"; target = start; }
+        else if (end && now < end) { phase = "window open"; target = end; }
+        else { phase = "window closed"; target = null; }
+        var parts = target ? remainingParts(target - now) : { days: 0, hours: 0, mins: 0, secs: 0 };
+        var phaseLabel = phase === "to window" ? "Until window opens" :
+          phase === "window open" ? "Window is open — time left in window" :
+          "Window has closed — awaiting an official result (not assumed launched)";
+        countHtml =
+          '<div class="avg-label" id="heroPhase">' + escapeHtml(phaseLabel) + '</div>' +
+          '<div class="count-down" id="heroCount" data-phase="' + phase + '">' +
+            cdBox(parts.days, "Days") + cdBox(parts.hours, "Hours") +
+            cdBox(parts.mins, "Min") + cdBox(parts.secs, "Sec") +
+          "</div>";
+      }
+      var watch = missionPage(row);
+      var links = "";
+      if (watch) {
+        links += '<a href="' + escapeHtml(watch) + '" target="_blank" rel="noopener">SpaceX mission page</a>';
+      }
+      links += '<a class="quiet" href="https://www.spacex.com/launches/" target="_blank" rel="noopener">All official launches</a>';
+
+      var viewNote = row.site === "vandenberg"
+        ? "From Rosamond, look west / southwest toward Vandenberg. Visibility is never guaranteed."
+        : "This is not a Vandenberg launch. Visibility from Rosamond is not expected and is never promised.";
+
+      hero.innerHTML =
+        '<div class="panel">' +
+          '<div class="avg-label">Next ' + (state.site === "vandenberg" ? "Vandenberg" : "SpaceX") + ' launch</div>' +
+          '<div class="hero-title">' + escapeHtml(row.name) + '</div>' +
+          '<div class="hero-sub">' + escapeHtml(row.vehicle || "Falcon 9") + " · " + escapeHtml(siteLabel(row)) + "</div>" +
+          '<div style="display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 8px;">' +
+            '<span class="badge ' + confirmationClass(row) + '">' + escapeHtml(confirmationText(row)) + "</span>" +
+            (light ? '<span class="badge' + (light.key === "day" ? " warn" : "") + '">' + escapeHtml(light.label) + "</span>" : "") +
+          "</div>" +
+          countHtml +
+          '<dl class="metrics">' +
+            metric("Window", formatWindow(row), row.precise ? "Can still slip or scrub" : "Date not set to a clock time") +
+            metric("Landing", row.landing || "Not listed", row.landing_detail || "") +
+            metric("Booster", boosterLine(row) || "Not listed", "") +
+            metric("Lighting / view", light ? light.label : "Unknown until a precise window is set", viewNote) +
+          "</dl>" +
+          '<div class="hero-links">' + links + "</div>" +
+        "</div>" +
+        '<div class="panel">' +
+          '<div class="section-h" style="margin-top:0;"><h2>Mission</h2><p>' + escapeHtml(row.mission_type || row.orbit || "Details") + "</p></div>" +
+          '<p class="notice" style="margin:0;">' + escapeHtml(row.description || "No official public mission description is listed.") + "</p>" +
+          (row.orbit ? "<p class='notice' style='margin:10px 0 0;'>Orbit: " + escapeHtml(row.orbit) + "</p>" : "") +
+        "</div>";
+    }
+
+    function cdBox(n, label) {
+      return '<div class="cd-box"><span class="n">' + pad2(n) + '</span><span class="l">' + label + "</span></div>";
+    }
+
+    function metric(dt, dd, small) {
+      return '<div class="metric"><dt>' + escapeHtml(dt) + "</dt><dd>" + escapeHtml(dd) +
+        (small ? "<small>" + escapeHtml(small) + "</small>" : "") + "</dd></div>";
+    }
+
+    function tickHero() {
+      var box = document.getElementById("heroCount");
+      if (!box || !box.getAttribute("data-phase")) return;
+      var rows = filteredRows();
+      var row = nextHero(rows);
+      if (!row || !row.precise) return;
+      var start = asDate(row.window_start || row.net);
+      var end = asDate(row.window_end);
+      var now = new Date();
+      var phase, target;
+      if (now < start) { phase = "to window"; target = start; }
+      else if (end && now < end) { phase = "window open"; target = end; }
+      else { phase = "window closed"; target = null; }
+      if (box.getAttribute("data-phase") !== phase) {
+        renderHero(row);
+        return;
+      }
+      if (!target) return;
+      var parts = remainingParts(target - now);
+      var nums = box.querySelectorAll(".n");
+      if (nums.length === 4) {
+        nums[0].textContent = pad2(parts.days);
+        nums[1].textContent = pad2(parts.hours);
+        nums[2].textContent = pad2(parts.mins);
+        nums[3].textContent = pad2(parts.secs);
+      }
+    }
+
+    function cardHtml(row) {
+      var open = !!state.openIds[row.id];
+      var light = lightingFor(row);
+      var when = row.precise || state.kind === "recent" ? formatWindow(row) : formatNet(row);
+      var sub = [siteLabel(row), row.landing || null, light ? light.label : null].filter(Boolean).join(" · ");
+      var watch = missionPage(row);
+      var details = "";
+      details += detail("Window", (row.precise || state.kind === "recent") ? formatWindow(row) : formatNet(row));
+      details += detail("Pad", (row.pad || siteLabel(row)));
+      if (row.landing) details += detail("Landing", row.landing + (row.landing_detail ? " — " + row.landing_detail : ""));
+      var boost = boosterLine(row);
+      if (boost) details += detail("Booster", boost);
+      if (row.orbit) details += detail("Orbit", row.orbit);
+      if (row.mission_type) details += detail("Mission type", row.mission_type);
+      if (row.description) details += detail("About", row.description);
+      if (light) details += detail("Lighting", light.label + ". Lighting only — visibility from Rosamond is never guaranteed.");
+      if (row.site === "vandenberg") {
+        details += detail("From Rosamond", "Look west / southwest toward Vandenberg. A plume is not promised from 130 miles inland.");
+      }
+      if (watch) details += '<dt>Official page</dt><dd><a href="' + escapeHtml(watch) + '" target="_blank" rel="noopener">' + escapeHtml(watch.replace("https://", "")) + "</a></dd>";
+      return (
+        '<button type="button" class="ex-card' + (open ? " open" : "") + '" data-id="' + escapeHtml(row.id) + '" aria-expanded="' + (open ? "true" : "false") + '">' +
+          '<div class="ex-head">' +
+            '<span class="ex-name">' + escapeHtml(row.name) + "</span>" +
+            '<span class="badge ' + confirmationClass(row) + '">' + escapeHtml(confirmationText(row)) + "</span>" +
+          "</div>" +
+          '<div class="ex-time">' + escapeHtml(when) + "</div>" +
+          '<div class="ex-sub">' + escapeHtml(sub) + "</div>" +
+          '<div class="ex-detail">' + details + "</div>" +
+        "</button>"
+      );
+    }
+
+    function detail(dt, dd) {
+      return "<dt>" + escapeHtml(dt) + "</dt><dd>" + escapeHtml(dd) + "</dd>";
+    }
+
+    function renderList() {
+      var rows = filteredRows();
+      var siteName = state.site === "vandenberg" ? "Vandenberg" : "SpaceX";
+      var kindName = state.kind === "recent" ? "Recent" : "Upcoming";
+      els.listTitle.textContent = kindName + " " + siteName;
+      els.listCaption.textContent = state.kind === "recent"
+        ? "Official results as listed — times in Pacific Time"
+        : "Windows in Pacific Time · tap a card for details";
+
+      if (!rows.length) {
+        els.launchList.innerHTML = '<div class="empty">No ' + escapeHtml(kindName.toLowerCase()) + " " + escapeHtml(siteName) + " launches are listed right now.</div>";
+        renderHero(null);
+        return;
+      }
+      if (state.kind === "upcoming") renderHero(nextHero(rows));
+      else renderHero(null);
+
+      var parts = splitLists(rows);
+      var html = "";
+      parts.dated.forEach(function (r) { html += cardHtml(r); });
+      if (parts.net.length) {
+        html += '<div class="net-break"><div class="section-h"><h2>NET / date unset</h2><p>These are not precise windows</p></div></div>';
+        parts.net.forEach(function (r) { html += cardHtml(r); });
+      }
+      els.launchList.innerHTML = html;
+    }
+
+    function renderMeta() {
+      if (state.message) {
+        els.banner.hidden = false;
+        els.banner.className = "notice" + (state.messageError ? " error" : "");
+        els.banner.textContent = state.message;
+      } else {
+        els.banner.hidden = true;
+        els.banner.textContent = "";
+      }
+      var when = state.updatedAt ? formatWhen(state.updatedAt) : "time unknown";
+      if (state.source === "live") {
+        setStatus("st-live", "Live Library 2", "Live refresh " + when);
+      } else if (state.source === "cache") {
+        setStatus("st-live", "Snapshot", "Updated " + when);
+      } else if (state.source === "stale") {
+        setStatus("st-stale", "Snapshot only", "Updated " + when);
+      } else {
+        setStatus("st-unavailable", "No data", "Schedule unavailable");
+      }
+    }
+
+    function renderAll() {
+      renderClock();
+      els.siteVandenberg.setAttribute("aria-pressed", state.site === "vandenberg" ? "true" : "false");
+      els.siteAll.setAttribute("aria-pressed", state.site === "all" ? "true" : "false");
+      els.kindUpcoming.setAttribute("aria-pressed", state.kind === "upcoming" ? "true" : "false");
+      els.kindRecent.setAttribute("aria-pressed", state.kind === "recent" ? "true" : "false");
+      renderList();
+      renderMeta();
+    }
+
+    /* ---------- Launch Library live normalize (mirrors scripts/refresh_launches.py) ---------- */
+    function abbreviatePad(name) {
+      if (!name) return null;
+      var map = {
+        "Space Launch Complex 4E": "SLC-4E",
+        "Space Launch Complex 4W": "SLC-4W",
+        "Space Launch Complex 40": "SLC-40",
+        "Launch Complex 39A": "LC-39A",
+        "Landing Zone 1": "LZ-1",
+        "Landing Zone 2": "LZ-2",
+        "Landing Zone 4": "LZ-4",
+        "Landing Zone 40": "LZ-40"
+      };
+      if (map[name]) return map[name];
+      var m = name.match(/Landing Zone\s+([0-9A-Z]+)/i);
+      if (m) return "LZ-" + m[1].toUpperCase();
+      var p = name.match(/(?:Space )?Launch Complex\s+([0-9]+[A-Z]?)/i);
+      if (p) {
+        var num = p[1].toUpperCase();
+        return (num.indexOf("39") === 0 ? "LC-" : "SLC-") + num;
+      }
+      return name;
+    }
+
+    function classifySite(locationName, padName) {
+      var text = ((locationName || "") + " " + (padName || "")).toLowerCase();
+      if (text.indexOf("vandenberg") !== -1 || text.indexOf("vafb") !== -1) return { id: "vandenberg", name: "Vandenberg SFB" };
+      if (text.indexOf("starbase") !== -1 || text.indexOf("boca chica") !== -1 || text.indexOf("brownsville") !== -1) return { id: "starbase", name: "Starbase" };
+      if (/cape canaveral|kennedy space|ccsfs|ksc|merritt|florida/.test(text)) return { id: "florida", name: "Florida" };
+      return { id: "other", name: locationName || "Unknown site" };
+    }
+
+    function isPrecise(name, abbrev) {
+      var s = ((name || "") + " " + (abbrev || "")).toLowerCase();
+      return s.split(/\s+/).some(function (t) { return PRECISE[t]; });
+    }
+
+    function officialSpacexUrl(info) {
+      if (!Array.isArray(info)) return null;
+      var best = null, score = -1;
+      info.forEach(function (item) {
+        var url = item && item.url;
+        if (!url || url.indexOf("spacex.com") === -1) return;
+        var typ = (((item.type || {}).name) || "").toLowerCase();
+        var s = (item.priority || 0) + (typ === "official page" || url.indexOf("/launches/") !== -1 ? 100 : 0);
+        if (s > score) { score = s; best = url; }
+      });
+      return best;
+    }
+
+    function officialWebcast(vids) {
+      if (!Array.isArray(vids)) return null;
+      for (var i = 0; i < vids.length; i++) {
+        var item = vids[i] || {};
+        var typ = (((item.type || {}).name) || "").toLowerCase();
+        var url = item.url || "";
+        var source = (item.source || "").toLowerCase();
+        if (!url) continue;
+        if (typ === "official webcast" || typ === "official video") return url;
+        if (source.indexOf("spacex") !== -1 || url.indexOf("spacex.com") !== -1) return url;
+      }
+      return null;
+    }
+
+    function landingSummary(rocket) {
+      var stages = (rocket && rocket.launcher_stage) || [];
+      if (!stages.length) return {};
+      var s = stages[0] || {};
+      var landing = s.landing || {};
+      var loc = landing.location || {};
+      var typ = landing.type || {};
+      var launcher = s.launcher || {};
+      var locName = loc.name || "";
+      var abbrev = loc.abbrev;
+      var typName = typ.name || typ.abbrev || "";
+      var label = null;
+      var booster = launcher.serial_number;
+      if (booster && /^unknown/i.test(booster)) booster = null;
+      if (abbrev === "OCISLY" || abbrev === "ASOG" || abbrev === "JRTI" || /drone/i.test(typName) || typ.abbrev === "ASDS") {
+        label = (abbrev || locName) + " droneship";
+      } else if (/^landing zone/i.test(locName) || (abbrev && abbrev.indexOf("LZ") === 0)) {
+        label = abbreviatePad(locName) || abbrev || locName;
+      } else if (/expend/i.test(typName)) {
+        label = "Expended";
+      } else if (locName) {
+        label = abbrev || abbreviatePad(locName) || locName;
+      }
+      return {
+        label: label,
+        type: typName,
+        location: locName || null,
+        abbrev: abbrev || null,
+        detail: landing.description || null,
+        success: landing.success,
+        booster: booster,
+        booster_flights: launcher.flights
+      };
+    }
+
+    function normalize(item, kind) {
+      var pad = item.pad || {};
+      var location = pad.location || {};
+      var mission = item.mission || {};
+      var rocket = item.rocket || {};
+      var config = rocket.configuration || {};
+      var status = item.status || {};
+      var precision = item.net_precision || {};
+      var site = classifySite(location.name, pad.name);
+      var landing = landingSummary(rocket);
+      var spacexUrl = officialSpacexUrl(item.infoURLs);
+      var precise = isPrecise(precision.name, precision.abbrev);
+      var st = (status.abbrev || "").toUpperCase();
+      var tentative = st === "TBD" || st === "TBC" || st === "NET" || st === "TBA";
+      var confirmed = !!(spacexUrl && precise && !tentative);
+      var name = item.name || "";
+      if (name.indexOf(" | ") !== -1) name = name.split(" | ").slice(1).join(" | ");
+      if (!name && mission.name) name = mission.name;
+      var orbit = mission.orbit && typeof mission.orbit === "object" ? mission.orbit.name : mission.orbit;
+      var image = item.image;
+      if (image && typeof image === "object") image = image.image_url || image.url;
+      return {
+        id: item.id,
+        name: name || "Untitled mission",
+        full_name: item.name,
+        vehicle: config.full_name || config.name || "Falcon 9",
+        net: item.net,
+        window_start: item.window_start,
+        window_end: item.window_end,
+        precision: precision.name,
+        precision_abbrev: precision.abbrev,
+        precise: precise,
+        status: status.name,
+        status_abbrev: status.abbrev,
+        confirmed: confirmed,
+        confirmation_label: confirmed ? "SpaceX-listed" : "Tentative",
+        pad: pad.name,
+        pad_abbrev: abbreviatePad(pad.name),
+        pad_latitude: pad.latitude,
+        pad_longitude: pad.longitude,
+        site: site.id,
+        site_name: site.name,
+        location_name: location.name,
+        landing: landing.label || null,
+        landing_type: landing.type || null,
+        landing_location: landing.location || null,
+        landing_detail: landing.detail || null,
+        landing_success: landing.success,
+        booster: landing.booster || null,
+        booster_flights: landing.booster_flights,
+        orbit: orbit || null,
+        mission_type: mission.type || null,
+        description: mission.description || null,
+        spacex_url: spacexUrl,
+        webcast_url: officialWebcast(item.vidURLs),
+        kind: kind
+      };
+    }
+
+    function applyPayload(payload, source, message, isError) {
+      state.payload = payload;
+      state.source = source;
+      state.updatedAt = asDate(payload && payload.generated_at) || new Date();
+      state.message = message || "";
+      state.messageError = !!isError;
+      renderAll();
+    }
+
+    function loadSnapshot() {
+      return fetch(LOCAL_JSON + "?t=" + Date.now(), { cache: "no-store" }).then(function (res) {
+        if (!res.ok) throw new Error("Snapshot HTTP " + res.status);
+        return res.json();
+      }).then(function (data) {
+        if (!data || !Array.isArray(data.upcoming)) throw new Error("Snapshot was empty");
+        return data;
+      });
+    }
+
+    function fetchLibrary() {
+      var upcomingUrl = LL + "/launch/upcoming/?lsp__id=" + SPACEX_ID + "&limit=50&mode=detailed";
+      var recentUrl = LL + "/launch/previous/?lsp__id=" + SPACEX_ID + "&limit=20&mode=detailed";
+      return Promise.all([
+        fetch(upcomingUrl, { cache: "no-store" }),
+        fetch(recentUrl, { cache: "no-store" })
+      ]).then(function (responses) {
+        var limited = responses.some(function (r) { return r.status === 429; });
+        if (limited) {
+          var err = new Error("rate-limited");
+          err.code = 429;
+          throw err;
+        }
+        if (!responses[0].ok || !responses[1].ok) {
+          throw new Error("Launch Library HTTP " + responses[0].status + "/" + responses[1].status);
+        }
+        return Promise.all(responses.map(function (r) { return r.json(); }));
+      }).then(function (bodies) {
+        var upcoming = (bodies[0].results || []).map(function (x) { return normalize(x, "upcoming"); });
+        var recent = (bodies[1].results || []).map(function (x) { return normalize(x, "recent"); });
+        if (!upcoming.length) throw new Error("Live feed returned no upcoming launches");
+        return {
+          generated_at: new Date().toISOString(),
+          timezone: TZ,
+          upcoming: upcoming,
+          recent: recent,
+          sources: (state.payload && state.payload.sources) || []
+        };
+      });
+    }
+
+    function boot() {
+      setStatus("st-connecting", "Loading", "Loading schedule");
+      loadSnapshot().then(function (data) {
+        applyPayload(data, "cache", "");
+      }).catch(function (err) {
+        applyPayload(null, "error", "Could not load the launch snapshot. " + (err && err.message ? err.message : "Try Refresh."), true);
+      });
+    }
+
+    function refresh() {
+      if (state.loading) return;
+      state.loading = true;
+      els.refreshBtn.disabled = true;
+      setStatus("st-connecting", "Refreshing", "Refreshing");
+      fetchLibrary().then(function (live) {
+        applyPayload(live, "live", "Live Launch Library 2 refresh at " + formatWhen(new Date()) + ".");
+      }).catch(function (err) {
+        var rate = err && err.code === 429;
+        return loadSnapshot().then(function (data) {
+          var msg = rate
+            ? "Live feed is rate-limited. Showing the hourly snapshot instead."
+            : "Live feed unavailable (" + ((err && err.message) || "error") + "). Showing the hourly snapshot.";
+          applyPayload(data, "stale", msg, !rate);
+        }).catch(function () {
+          state.message = (err && err.message) || "Refresh failed.";
+          state.messageError = true;
+          setStatus("st-unavailable", "Refresh failed", "Refresh failed");
+          renderMeta();
+        });
+      }).then(function () {
+        state.loading = false;
+        els.refreshBtn.disabled = false;
+      });
+    }
+
+    els.refreshBtn.addEventListener("click", refresh);
+    els.siteVandenberg.addEventListener("click", function () { state.site = "vandenberg"; renderAll(); });
+    els.siteAll.addEventListener("click", function () { state.site = "all"; renderAll(); });
+    els.kindUpcoming.addEventListener("click", function () { state.kind = "upcoming"; renderAll(); });
+    els.kindRecent.addEventListener("click", function () { state.kind = "recent"; renderAll(); });
+    els.launchList.addEventListener("click", function (ev) {
+      var btn = ev.target.closest(".ex-card");
+      if (!btn) return;
+      var id = btn.getAttribute("data-id");
+      if (!id) return;
+      if (ev.target.closest("a")) return;
+      state.openIds[id] = !state.openIds[id];
+      btn.classList.toggle("open", state.openIds[id]);
+      btn.setAttribute("aria-expanded", state.openIds[id] ? "true" : "false");
+    });
+
+    renderClock();
+    setInterval(function () {
+      renderClock();
+      tickHero();
+    }, 1000);
+
+    document.addEventListener("visibilitychange", function () {
+      if (!document.hidden) { renderClock(); tickHero(); }
+    });
+
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("./sw.js").catch(function () {});
+    }
+
+    boot();
+  })();
+  </script>
+</body>
+</html>

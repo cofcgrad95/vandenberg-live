@@ -1,0 +1,39 @@
+name: Refresh launch data
+
+on:
+  schedule:
+    # Hourly. Two Launch Library 2 requests per run, well under the free throttle.
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-launches
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refresh data/launches.json
+        run: python scripts/refresh_launches.py
+
+      - name: Commit if the schedule changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/launches.json
+          if git diff --cached --quiet; then
+            echo "No data change"
+            exit 0
+          fi
+          git commit -m "Refresh launch data from Launch Library 2"
+          git push
