@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T00:27:55Z",
+  "generated_at": "2026-11-27T02:26:15Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -69,7 +69,7 @@
       "mission_type": "Government/Top Secret",
       "description": "A classified mission for the United States Space Force. It is possibly a batch of classified LEO satellites based on SpaceX’s Starshield satellite bus, based on locations of rocket stage drop zones being exact fits with previous Starlink Group 15 launches.",
       "spacex_url": "https://www.spacex.com/launches/ussf380",
-      "webcast_url": null,
+      "webcast_url": "https://x.com/i/broadcasts/2ybQqgpAAEJmBB",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
       "last_updated": "2026-11-26T11:45:38Z",
@@ -124,7 +124,7 @@
       "mission_type": "Resupply",
       "description": "This is the 25th flight of the Orbital ATK's uncrewed resupply spacecraft Cygnus and its 24th flight to the International Space Station under the Commercial Resupply Services contract with NASA.",
       "spacex_url": "https://www.spacex.com/launches/ng25",
-      "webcast_url": null,
+      "webcast_url": "https://www.youtube.com/watch?v=YLrybIli73I",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
       "last_updated": "2026-11-26T11:44:54Z",
@@ -159,7 +159,7 @@
       "landing_abbrev": "OCISLY",
       "landing_detail": "The Falcon 9 first stage will land on ASDS OCISLY after its flight.",
       "landing_success": null,
-      "booster": null,
+      "booster": "Unknown F9",
       "booster_flights": null,
       "landing_stages": [
         {
@@ -170,7 +170,7 @@
           "detail": "The Falcon 9 first stage will land on ASDS OCISLY after its flight.",
           "attempt": true,
           "success": null,
-          "booster": null,
+          "booster": "Unknown F9",
           "booster_flights": null,
           "flight_number": null
         }
@@ -234,7 +234,7 @@
       "mission_type": "Earth Science",
       "description": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation services. Operating in a unique mid-inclination orbit, CHORUS will be able to image day or night, regardless of weather conditions, with daily access of up to 95% of the coverage area. From an industry-leading 700km-wide imaging swath down to sub-metre high resolution, CHORUS will provide the most extensive and unrivalled Earth observation radar imaging capacity available on the market in a single mission.\r\n\r\nAlso on board this mission are 2 satellites from ICEYE and PECCY.",
       "spacex_url": "https://www.spacex.com/launches/mdachorus",
-      "webcast_url": null,
+      "webcast_url": "https://x.com/i/broadcasts/2VNlrbYvYNmMgM",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
       "last_updated": "2026-11-25T18:22:04Z",
@@ -311,7 +311,7 @@
       "landing_abbrev": "ASOG",
       "landing_detail": "The Falcon 9 first stage will land on ASDS ASOG after its flight.",
       "landing_success": null,
-      "booster": null,
+      "booster": "Unknown F9",
       "booster_flights": null,
       "landing_stages": [
         {
@@ -322,7 +322,7 @@
           "detail": "The Falcon 9 first stage will land on ASDS ASOG after its flight.",
           "attempt": true,
           "success": null,
-          "booster": null,
+          "booster": "Unknown F9",
           "booster_flights": null,
           "flight_number": null
         }
@@ -366,7 +366,7 @@
       "landing_abbrev": "LZ-4",
       "landing_detail": "The Falcon 9 first stage will land on Landing Zone 4 after its flight.",
       "landing_success": null,
-      "booster": null,
+      "booster": "Unknown F9",
       "booster_flights": null,
       "landing_stages": [
         {
@@ -377,7 +377,7 @@
           "detail": "The Falcon 9 first stage will land on Landing Zone 4 after its flight.",
           "attempt": true,
           "success": null,
-          "booster": null,
+          "booster": "Unknown F9",
           "booster_flights": null,
           "flight_number": null
         }
@@ -421,7 +421,7 @@
       "landing_abbrev": null,
       "landing_detail": null,
       "landing_success": null,
-      "booster": null,
+      "booster": "Unknown F9",
       "booster_flights": null,
       "landing_stages": [
         {
@@ -432,7 +432,7 @@
           "detail": null,
           "attempt": null,
           "success": null,
-          "booster": null,
+          "booster": "Unknown F9",
           "booster_flights": null,
           "flight_number": null
         }
@@ -476,7 +476,7 @@
       "landing_abbrev": null,
       "landing_detail": null,
       "landing_success": null,
-      "booster": null,
+      "booster": "Unknown F9",
       "booster_flights": null,
       "landing_stages": [
         {
@@ -487,7 +487,7 @@
           "detail": null,
           "attempt": null,
           "success": null,
-          "booster": null,
+          "booster": "Unknown F9",
           "booster_flights": null,
           "flight_number": null
         }
@@ -531,7 +531,7 @@
       "landing_abbrev": null,
       "landing_detail": null,
       "landing_success": null,
-      "booster": null,
+      "booster": "Unknown F9",
       "booster_flights": null,
       "landing_stages": [
         {
@@ -542,7 +542,7 @@
           "detail": null,
           "attempt": null,
           "success": null,
-          "booster": null,
+          "booster": "Unknown F9",
           "booster_flights": null,
           "flight_number": null
         }
@@ -586,7 +586,7 @@
       "landing_abbrev": "OCISLY",
       "landing_detail": "The Falcon 9 first stage will land on ASDS OCISLY after its flight.",
       "landing_success": null,
-      "booster": null,
+      "booster": "Unknown F9",
       "booster_flights": null,
       "landing_stages": [
         {
@@ -597,7 +597,7 @@
           "detail": "The Falcon 9 first stage will land on ASDS OCISLY after its flight.",
           "attempt": true,
           "success": null,
-          "booster": null,
+          "booster": "Unknown F9",
           "booster_flights": null,
           "flight_number": null
         }
@@ -606,7 +606,7 @@
       "mission_type": "Communications",
       "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
       "spacex_url": "https://www.spacex.com/launches/sl-15-21",
-      "webcast_url": null,
+      "webcast_url": "https://x.com/i/broadcasts/1aJbdEgvmWaKX",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
       "last_updated": "2026-11-20T18:33:02Z",
@@ -641,7 +641,7 @@
       "landing_abbrev": "ASOG",
       "landing_detail": "The Falcon 9 first stage will land on ASDS ASOG after its flight.",
       "landing_success": null,
-      "booster": null,
+      "booster": "Unknown F9",
       "booster_flights": null,
       "landing_stages": [
         {
@@ -652,7 +652,7 @@
           "detail": "The Falcon 9 first stage will land on ASDS ASOG after its flight.",
           "attempt": true,
           "success": null,
-          "booster": null,
+          "booster": "Unknown F9",
           "booster_flights": null,
           "flight_number": null
         }
@@ -1158,7 +1158,7 @@
       "landing_abbrev": "N/A",
       "landing_detail": "The center core will attempt to land on an ASDS after launch.",
       "landing_success": null,
-      "booster": null,
+      "booster": "Unknown FH",
       "booster_flights": null,
       "landing_stages": [
         {
@@ -1169,7 +1169,7 @@
           "detail": "The center core will attempt to land on an ASDS after launch.",
           "attempt": true,
           "success": null,
-          "booster": null,
+          "booster": "Unknown FH",
           "booster_flights": null,
           "flight_number": null
         },
@@ -1181,7 +1181,7 @@
           "detail": "the sidebooster will attempt to land at the launch site after launch.",
           "attempt": true,
           "success": null,
-          "booster": null,
+          "booster": "Unknown FH",
           "booster_flights": null,
           "flight_number": null
         },
@@ -1193,7 +1193,7 @@
           "detail": "the sidebooster will attempt to land at the launch site after launch.",
           "attempt": true,
           "success": null,
-          "booster": null,
+          "booster": "Unknown FH",
           "booster_flights": null,
           "flight_number": null
         }
@@ -1237,7 +1237,7 @@
       "landing_abbrev": "LZ-40",
       "landing_detail": "The Falcon 9 first stage will land back at the launch site after this flight.",
       "landing_success": null,
-      "booster": null,
+      "booster": "Unknown F9",
       "booster_flights": null,
       "landing_stages": [
         {
@@ -1248,7 +1248,7 @@
           "detail": "The Falcon 9 first stage will land back at the launch site after this flight.",
           "attempt": true,
           "success": null,
-          "booster": null,
+          "booster": "Unknown F9",
           "booster_flights": null,
           "flight_number": null
         }
@@ -1418,7 +1418,7 @@
       "landing_abbrev": null,
       "landing_detail": null,
       "landing_success": null,
-      "booster": null,
+      "booster": "Unknown F9",
       "booster_flights": null,
       "landing_stages": [
         {
@@ -1429,7 +1429,7 @@
           "detail": null,
           "attempt": null,
           "success": null,
-          "booster": null,
+          "booster": "Unknown F9",
           "booster_flights": null,
           "flight_number": null
         }
@@ -1473,7 +1473,7 @@
       "landing_abbrev": null,
       "landing_detail": null,
       "landing_success": null,
-      "booster": null,
+      "booster": "Unknown F9",
       "booster_flights": null,
       "landing_stages": [
         {
@@ -1484,7 +1484,7 @@
           "detail": null,
           "attempt": null,
           "success": null,
-          "booster": null,
+          "booster": "Unknown F9",
           "booster_flights": null,
           "flight_number": null
         }
@@ -1528,7 +1528,7 @@
       "landing_abbrev": "LZ-40",
       "landing_detail": "The Falcon 9 first stage will land back at the launch site at Landing Zone 40 after its flight.",
       "landing_success": null,
-      "booster": null,
+      "booster": "Unknown F9",
       "booster_flights": null,
       "landing_stages": [
         {
@@ -1539,7 +1539,7 @@
           "detail": "The Falcon 9 first stage will land back at the launch site at Landing Zone 40 after its flight.",
           "attempt": true,
           "success": null,
-          "booster": null,
+          "booster": "Unknown F9",
           "booster_flights": null,
           "flight_number": null
         }
@@ -1625,7 +1625,7 @@
       "landing_abbrev": null,
       "landing_detail": null,
       "landing_success": null,
-      "booster": null,
+      "booster": "Unknown F9",
       "booster_flights": null,
       "landing_stages": [
         {
@@ -1636,7 +1636,7 @@
           "detail": null,
           "attempt": null,
           "success": null,
-          "booster": null,
+          "booster": "Unknown F9",
           "booster_flights": null,
           "flight_number": null
         }
@@ -1722,7 +1722,7 @@
       "landing_abbrev": null,
       "landing_detail": null,
       "landing_success": null,
-      "booster": null,
+      "booster": "Unknown F9",
       "booster_flights": null,
       "landing_stages": [
         {
@@ -1733,7 +1733,7 @@
           "detail": null,
           "attempt": null,
           "success": null,
-          "booster": null,
+          "booster": "Unknown F9",
           "booster_flights": null,
           "flight_number": null
         }
@@ -1777,7 +1777,7 @@
       "landing_abbrev": null,
       "landing_detail": null,
       "landing_success": null,
-      "booster": null,
+      "booster": "Unknown F9",
       "booster_flights": null,
       "landing_stages": [
         {
@@ -1788,7 +1788,7 @@
           "detail": null,
           "attempt": null,
           "success": null,
-          "booster": null,
+          "booster": "Unknown F9",
           "booster_flights": null,
           "flight_number": null
         }
@@ -1832,7 +1832,7 @@
       "landing_abbrev": null,
       "landing_detail": null,
       "landing_success": null,
-      "booster": null,
+      "booster": "Unknown F9",
       "booster_flights": null,
       "landing_stages": [
         {
@@ -1843,7 +1843,7 @@
           "detail": null,
           "attempt": null,
           "success": null,
-          "booster": null,
+          "booster": "Unknown F9",
           "booster_flights": null,
           "flight_number": null
         }
@@ -1887,7 +1887,7 @@
       "landing_abbrev": null,
       "landing_detail": null,
       "landing_success": null,
-      "booster": null,
+      "booster": "Unknown F9",
       "booster_flights": null,
       "landing_stages": [
         {
@@ -1898,7 +1898,7 @@
           "detail": null,
           "attempt": null,
           "success": null,
-          "booster": null,
+          "booster": "Unknown F9",
           "booster_flights": null,
           "flight_number": null
         }
@@ -1984,7 +1984,7 @@
       "landing_abbrev": null,
       "landing_detail": null,
       "landing_success": null,
-      "booster": null,
+      "booster": "Unknown F9",
       "booster_flights": null,
       "landing_stages": [
         {
@@ -1995,7 +1995,7 @@
           "detail": null,
           "attempt": null,
           "success": null,
-          "booster": null,
+          "booster": "Unknown F9",
           "booster_flights": null,
           "flight_number": null
         }
@@ -2081,7 +2081,7 @@
       "landing_abbrev": null,
       "landing_detail": null,
       "landing_success": null,
-      "booster": null,
+      "booster": "Unknown F9",
       "booster_flights": null,
       "landing_stages": [
         {
@@ -2092,7 +2092,7 @@
           "detail": null,
           "attempt": null,
           "success": null,
-          "booster": null,
+          "booster": "Unknown F9",
           "booster_flights": null,
           "flight_number": null
         }
@@ -2262,7 +2262,7 @@
       "landing_abbrev": null,
       "landing_detail": null,
       "landing_success": null,
-      "booster": null,
+      "booster": "Unknown F9",
       "booster_flights": null,
       "landing_stages": [
         {
@@ -2273,7 +2273,7 @@
           "detail": null,
           "attempt": null,
           "success": null,
-          "booster": null,
+          "booster": "Unknown F9",
           "booster_flights": null,
           "flight_number": null
         }
@@ -2317,7 +2317,7 @@
       "landing_abbrev": "LZ-40",
       "landing_detail": "The Falcon 9 first stage will land back at the launch site after its flight.",
       "landing_success": null,
-      "booster": null,
+      "booster": "Unknown F9",
       "booster_flights": null,
       "landing_stages": [
         {
@@ -2328,7 +2328,7 @@
           "detail": "The Falcon 9 first stage will land back at the launch site after its flight.",
           "attempt": true,
           "success": null,
-          "booster": null,
+          "booster": "Unknown F9",
           "booster_flights": null,
           "flight_number": null
         }
@@ -2520,7 +2520,7 @@
       "mission_type": "Government/Top Secret",
       "description": "A classified mission for the United States Space Force. It is possibly a batch of classified LEO satellites based on SpaceX’s Starshield satellite bus, based on locations of ascent rocket stage drop zones being fits with previous SDA Transport Layer launches.",
       "spacex_url": "https://www.spacex.com/launches/ussf266",
-      "webcast_url": null,
+      "webcast_url": "https://x.com/i/broadcasts/2JQXBjLyYOQrpX",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
       "last_updated": "2026-11-25T02:45:38Z",
@@ -2575,7 +2575,7 @@
       "mission_type": "Government/Top Secret",
       "description": "Fifteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
       "spacex_url": "https://www.spacex.com/launches/nrol136",
-      "webcast_url": null,
+      "webcast_url": "https://x.com/i/broadcasts/2yboJapzrmYNbe",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg",
       "last_updated": "2026-11-23T01:22:16Z",
@@ -2630,7 +2630,7 @@
       "mission_type": "Government/Top Secret",
       "description": "A classified mission for the United States Space Force. It is possibly a batch of classified LEO satellites based on SpaceX’s Starshield satellite bus, based on locations of rocket stage drop zones being exact fits with previous Starlink Group 15 launches.",
       "spacex_url": "https://www.spacex.com/launches/ussf317",
-      "webcast_url": null,
+      "webcast_url": "https://x.com/i/broadcasts/2lgkMvaRVPMdYR",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20261122120902.jpg",
       "last_updated": "2026-11-22T12:09:09Z",
@@ -2685,7 +2685,7 @@
       "mission_type": "Communications",
       "description": "15th test flight of the two-stage Starship launch vehicle and 4th flight of Starship V3. Second Starship flight to deploy satellites (a group of Starlink satellites known as Starlink Group 31-2) into stable Low Earth Orbit and first ever to attempt returning the Starship 2nd stage back to the launch site.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary test objective on Flight 15 will be executing a successful launch, ascent, stage separation, boostback burn, and landing by pad arms catching. This will also be the 1st Starship V3 booster to attempt returning to its launch site.\r\n\r\nStarship will deliver 26 Starlink V3 satellites to orbit for the second time, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship’s heatshield and transmit imagery down to operators.",
       "spacex_url": "https://www.spacex.com/launches/starship-flight-15",
-      "webcast_url": null,
+      "webcast_url": "https://x.com/i/broadcasts/2brajgZlOKRMka",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
       "last_updated": "2026-11-22T05:34:51Z",
@@ -2740,7 +2740,7 @@
       "mission_type": "Government/Top Secret",
       "description": "A classified mission for the United States Space Force. It is possibly a batch of classified LEO satellites based on SpaceX’s Starshield satellite bus, based on locations of rocket stage drop zones being exact fits with previous Starlink Group 15 launches.",
       "spacex_url": "https://www.spacex.com/launches/ussf627",
-      "webcast_url": null,
+      "webcast_url": "https://x.com/i/broadcasts/2brkWyolnlBbLM",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
       "last_updated": "2026-11-15T19:10:31Z",
@@ -2795,7 +2795,7 @@
       "mission_type": "Government/Top Secret",
       "description": "A classified mission for the United States Space Force. It is possibly a batch of classified LEO satellites based on SpaceX’s Starshield satellite bus, based on locations of rocket stage drop zones being exact fits with previous Starlink Group 15 launches.",
       "spacex_url": "https://www.spacex.com/launches/ussf432",
-      "webcast_url": null,
+      "webcast_url": "https://x.com/i/broadcasts/1kKzDPYrZNdJv",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
       "last_updated": "2026-11-15T14:42:17Z",
@@ -2850,7 +2850,7 @@
       "mission_type": "Communications",
       "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
       "spacex_url": "https://www.spacex.com/launches/sl-15-18",
-      "webcast_url": null,
+      "webcast_url": "https://x.com/i/broadcasts/1DGleVlqoaqJL",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
       "last_updated": "2026-11-06T12:15:55Z",
@@ -2905,7 +2905,7 @@
       "mission_type": "Communications",
       "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
       "spacex_url": "https://www.spacex.com/launches/sl-15-16",
-      "webcast_url": null,
+      "webcast_url": "https://x.com/i/broadcasts/1mGPaZgYgLDJN",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
       "last_updated": "2026-10-28T01:05:50Z",
@@ -2960,7 +2960,7 @@
       "mission_type": "Communications",
       "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
       "spacex_url": "https://www.spacex.com/launches/sl-15-15",
-      "webcast_url": null,
+      "webcast_url": "https://x.com/i/broadcasts/1qKDzWkEraoJV",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
       "last_updated": "2026-10-24T20:04:33Z",
@@ -3015,7 +3015,7 @@
       "mission_type": "Dedicated Rideshare",
       "description": "Dedicated rideshare flight to a mid-inclination orbit with dozens of small microsatellites and nanosatellites for commercial and government customers.\r\n\r\nThis launch also carries the second demonstration mission for SpaceX’s Project Starfall, which aims to mass-produce reentry capsules designed to autonomously transport valuable customer experiments and other payloads safely back from space to Earth, including for in-orbit manufacturing. \r\n\r\nStarfall is a cylindrical shaped capsule approximately 0.75 meters tall with a diameter of 3.1 meters, weighing approximately 2100 kilograms, and capable of carrying 1000 kilograms of payload. It is designed to be carried on Starship flights.",
       "spacex_url": "https://www.spacex.com/launches/bandwagon5",
-      "webcast_url": null,
+      "webcast_url": "https://x.com/i/broadcasts/1nxeLMddZlEJX",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20251102082912.jpg",
       "last_updated": "2026-10-24T02:22:27Z",
@@ -3070,7 +3070,7 @@
       "mission_type": "Government/Top Secret",
       "description": "A classified mission for the United States Space Force. It is possibly a batch of classified LEO satellites based on SpaceX’s Starshield satellite bus, based on locations of ascent rocket stage drop zones being fits with previous SDA Transport Layer launches.",
       "spacex_url": "https://www.spacex.com/launches/ussf481",
-      "webcast_url": null,
+      "webcast_url": "https://x.com/i/broadcasts/1aJbdEzYpPaKX",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
       "last_updated": "2026-10-16T23:19:59Z",
@@ -3125,7 +3125,7 @@
       "mission_type": "Resupply",
       "description": "35th commercial resupply services mission to the International Space Station operated by SpaceX. The flight will be conducted under the second Commercial Resupply Services contract with NASA.\r\n\r\nCargo Dragon 2 brings supplies and payloads, including critical materials to directly support science and research investigations that occur onboard the orbiting laboratory.",
       "spacex_url": "https://www.spacex.com/launches/crs35",
-      "webcast_url": null,
+      "webcast_url": "https://www.youtube.com/watch?v=f8FE2R7esZ0",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20210520085648.jpeg",
       "last_updated": "2026-11-22T15:49:40Z",
@@ -3180,7 +3180,7 @@
       "mission_type": "Communications",
       "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
       "spacex_url": "https://www.spacex.com/launches/sl-15-25",
-      "webcast_url": null,
+      "webcast_url": "https://x.com/i/broadcasts/1yKAPwdemygxb",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
       "last_updated": "2026-10-13T10:10:50Z",
@@ -3235,7 +3235,7 @@
       "mission_type": "Government/Top Secret",
       "description": "Tranche 1 Transport Layer A is one of six missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Transport Layer constellation, which will provide assured, resilient, low-latency military data and connectivity worldwide to the full range of warfighter platforms from Low Earth Orbit satellites.\r\n\r\nThe constellation will be interconnected with Optical Inter-Satellite Links (OISLs) which have significantly increased performance over existing radio frequency crosslinks. It is expected to operate over Ka band, have stereo coverage and be dynamically networked for simpler hand-offs, greater bandwidth and fault tolerance.\r\n\r\nThis launch carries 21 satellites manufactured by Northrop Grumman.",
       "spacex_url": "https://www.spacex.com/launches/sda-t1tl-a",
-      "webcast_url": null,
+      "webcast_url": "https://x.com/i/broadcasts/1jGXgBoBYkRKZ",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
       "last_updated": "2026-10-11T14:37:18Z",
@@ -3314,7 +3314,7 @@
       "mission_type": "Government/Top Secret",
       "description": "Classified payload for the US National Reconnaissance Office.",
       "spacex_url": "https://www.spacex.com/launches/nrol97",
-      "webcast_url": null,
+      "webcast_url": "https://x.com/i/broadcasts/1oJMvNkPPXlxQ",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_heavy_image_20220129192819.jpeg",
       "last_updated": "2026-10-02T14:51:48Z",
@@ -3369,7 +3369,7 @@
       "mission_type": "Dedicated Rideshare",
       "description": "Dedicated rideshare flight to a sun-synchronous orbit with dozens of small microsatellites and nanosatellites for commercial and government customers.",
       "spacex_url": "https://www.spacex.com/launches/transporter18",
-      "webcast_url": null,
+      "webcast_url": "https://x.com/i/broadcasts/1RJjpbyQpOBKw",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
       "last_updated": "2026-10-16T12:02:28Z",
@@ -3424,7 +3424,7 @@
       "mission_type": "Human Exploration",
       "description": "SpaceX Crew-13 is the thirteenth crewed operational flight of a Crew Dragon spacecraft to the International Space Station as part of NASA's Commercial Crew Program.",
       "spacex_url": "https://www.spacex.com/launches/crew13",
-      "webcast_url": null,
+      "webcast_url": "https://www.youtube.com/watch?v=7ZiUbT1-djA",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20220301072106.jpeg",
       "last_updated": "2026-11-26T15:23:52Z",
@@ -3479,7 +3479,7 @@
       "mission_type": "Communications",
       "description": "14th test flight of the two-stage Starship launch vehicle. 3rd flight of Starship V3 and the first Starship flight to deploy satellites (a group of Starlink satellites known as Starlink Group 31-1) into stable Low Earth Orbit.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 6 orbits around the planet for nearly 10 hours, with splashdown targeted in the Pacific Ocean west of Chile.\r\n\r\nThe booster’s primary test objective on Flight 14 will be executing a successful launch, ascent, stage separation, boostback burn, and landing burn at an offshore landing point in the Gulf.\r\n\r\nStarship will deliver 26 Starlink V3 satellites to orbit for the first time, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation.",
       "spacex_url": "https://www.spacex.com/launches/starship-flight-14",
-      "webcast_url": null,
+      "webcast_url": "https://x.com/i/broadcasts/1qxvvenMPMQxB",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_liftof_image_20260929153327.jpg",
       "last_updated": "2026-09-29T15:33:32Z",
@@ -3534,7 +3534,7 @@
       "mission_type": "Government/Top Secret",
       "description": "A classified mission for the United States Space Force. It is possibly a batch of classified LEO satellites based on SpaceX’s Starshield satellite bus, based on locations of rocket stage drop zones being exact fits with previous Starlink Group 15 launches.",
       "spacex_url": "https://www.spacex.com/launches/ussf385",
-      "webcast_url": null,
+      "webcast_url": "https://x.com/i/broadcasts/1mxPaZqBEDjKN",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
       "last_updated": "2026-09-28T23:50:09Z",
@@ -3589,7 +3589,7 @@
       "mission_type": "Communications",
       "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
       "spacex_url": "https://www.spacex.com/launches/sl-15-27",
-      "webcast_url": null,
+      "webcast_url": "https://x.com/i/broadcasts/1nxnRBXEladxO",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
       "last_updated": "2026-09-20T23:59:42Z",
