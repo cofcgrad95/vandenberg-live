@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T05:13:40Z",
+  "generated_at": "2026-11-28T06:13:18Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -26,11 +26,11 @@
       "name": "USSF-380",
       "full_name": "Falcon 9 Block 5 | USSF-380",
       "vehicle": "Falcon 9 Block 5",
-      "net": "2026-11-29T04:39:00Z",
+      "net": "2026-11-29T04:39:03Z",
       "window_start": "2026-11-29T04:39:00Z",
       "window_end": "2026-11-29T08:39:00Z",
-      "precision": "Minute",
-      "precision_abbrev": "MIN",
+      "precision": "Second",
+      "precision_abbrev": "SEC",
       "precise": true,
       "status": "Go for Launch",
       "status_abbrev": "Go",
@@ -72,7 +72,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2ybQqgpAAEJmBB",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-      "last_updated": "2026-11-27T18:31:10Z",
+      "last_updated": "2026-11-28T05:57:19Z",
       "kind": "upcoming"
     },
     {
