@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:57:22Z",
+  "generated_at": "2026-11-29T16:59:56Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -22,9 +22,9 @@
   "upcoming": [
     {
       "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
-      "slug": "falcon-9-block-5-cygnus-crs-2-ng-25",
-      "name": "Cygnus CRS-2 NG-25",
-      "full_name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25",
+      "slug": "falcon-9-block-5-cygnus-crs-2-ng-25-ss-james-jim-a",
+      "name": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
+      "full_name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
       "vehicle": "Falcon 9 Block 5",
       "net": "2026-11-29T15:47:23Z",
       "window_start": "2026-11-29T15:47:23Z",
@@ -70,9 +70,9 @@
       "description": "This is the 25th flight of the Orbital ATK's uncrewed resupply spacecraft Cygnus and its 24th flight to the International Space Station under the Commercial Resupply Services contract with NASA.",
       "spacex_url": "https://www.spacex.com/launches/ng25",
       "webcast_url": "https://www.youtube.com/watch?v=p60kliiJUTs",
-      "webcast_live": true,
+      "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "last_updated": "2026-11-29T15:56:08Z",
+      "last_updated": "2026-11-29T16:53:21Z",
       "kind": "upcoming"
     },
     {
@@ -2473,9 +2473,9 @@
   "recent": [
     {
       "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
-      "slug": "falcon-9-block-5-cygnus-crs-2-ng-25",
-      "name": "Cygnus CRS-2 NG-25",
-      "full_name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25",
+      "slug": "falcon-9-block-5-cygnus-crs-2-ng-25-ss-james-jim-a",
+      "name": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
+      "full_name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
       "vehicle": "Falcon 9 Block 5",
       "net": "2026-11-29T15:47:23Z",
       "window_start": "2026-11-29T15:47:23Z",
@@ -2521,9 +2521,9 @@
       "description": "This is the 25th flight of the Orbital ATK's uncrewed resupply spacecraft Cygnus and its 24th flight to the International Space Station under the Commercial Resupply Services contract with NASA.",
       "spacex_url": "https://www.spacex.com/launches/ng25",
       "webcast_url": "https://www.youtube.com/watch?v=p60kliiJUTs",
-      "webcast_live": true,
+      "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "last_updated": "2026-11-29T15:56:08Z",
+      "last_updated": "2026-11-29T16:53:21Z",
       "kind": "recent"
     },
     {
