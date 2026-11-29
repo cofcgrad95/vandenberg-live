@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:58:54Z",
+  "generated_at": "2026-11-29T22:59:04Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -50,7 +50,7 @@
       "landing_detail": "The Falcon 9 first stage B1096 has landed back at the launch site after its 9th flight.",
       "landing_success": true,
       "booster": "B1096",
-      "booster_flights": 8,
+      "booster_flights": 9,
       "landing_stages": [
         {
           "type": "RTLS",
@@ -61,7 +61,7 @@
           "attempt": true,
           "success": true,
           "booster": "B1096",
-          "booster_flights": 8,
+          "booster_flights": 9,
           "flight_number": 9
         }
       ],
@@ -2501,7 +2501,7 @@
       "landing_detail": "The Falcon 9 first stage B1096 has landed back at the launch site after its 9th flight.",
       "landing_success": true,
       "booster": "B1096",
-      "booster_flights": 8,
+      "booster_flights": 9,
       "landing_stages": [
         {
           "type": "RTLS",
@@ -2512,7 +2512,7 @@
           "attempt": true,
           "success": true,
           "booster": "B1096",
-          "booster_flights": 8,
+          "booster_flights": 9,
           "flight_number": 9
         }
       ],
@@ -3161,7 +3161,7 @@
       "landing_detail": "The Falcon 9 first stage B1096 has landed back at the launch site after its 8th flight.",
       "landing_success": true,
       "booster": "B1096",
-      "booster_flights": 8,
+      "booster_flights": 9,
       "landing_stages": [
         {
           "type": "RTLS",
@@ -3172,7 +3172,7 @@
           "attempt": true,
           "success": true,
           "booster": "B1096",
-          "booster_flights": 8,
+          "booster_flights": 9,
           "flight_number": 8
         }
       ],
