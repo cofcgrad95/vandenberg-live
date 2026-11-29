@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:00:57Z",
+  "generated_at": "2026-11-29T21:58:54Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -32,8 +32,8 @@
       "precision": "Second",
       "precision_abbrev": "SEC",
       "precise": true,
-      "status": "Launch in Flight",
-      "status_abbrev": "In Flight",
+      "status": "Launch Successful",
+      "status_abbrev": "Success",
       "confirmed": true,
       "confirmation_label": "SpaceX-listed",
       "pad": "Space Launch Complex 40",
@@ -72,7 +72,7 @@
       "webcast_url": "https://www.youtube.com/watch?v=p60kliiJUTs",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "last_updated": "2026-11-29T16:53:21Z",
+      "last_updated": "2026-11-29T21:57:58Z",
       "kind": "upcoming"
     },
     {
@@ -2483,8 +2483,8 @@
       "precision": "Second",
       "precision_abbrev": "SEC",
       "precise": true,
-      "status": "Launch in Flight",
-      "status_abbrev": "In Flight",
+      "status": "Launch Successful",
+      "status_abbrev": "Success",
       "confirmed": true,
       "confirmation_label": "SpaceX-listed",
       "pad": "Space Launch Complex 40",
@@ -2523,7 +2523,7 @@
       "webcast_url": "https://www.youtube.com/watch?v=p60kliiJUTs",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "last_updated": "2026-11-29T16:53:21Z",
+      "last_updated": "2026-11-29T21:57:58Z",
       "kind": "recent"
     },
     {
