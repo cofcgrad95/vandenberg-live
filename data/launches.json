@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T06:32:25Z",
+  "generated_at": "2026-11-30T08:57:19Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -87,8 +87,8 @@
       "precision": "Second",
       "precision_abbrev": "SEC",
       "precise": true,
-      "status": "Launch in Flight",
-      "status_abbrev": "In Flight",
+      "status": "Launch Successful",
+      "status_abbrev": "Success",
       "confirmed": true,
       "confirmation_label": "SpaceX-listed",
       "pad": "Space Launch Complex 4E",
@@ -105,7 +105,7 @@
       "landing_detail": "The Falcon 9 first stage B1082 has landed on ASDS OCISLY after its 27th flight.",
       "landing_success": true,
       "booster": "B1082",
-      "booster_flights": 26,
+      "booster_flights": 27,
       "landing_stages": [
         {
           "type": "ASDS",
@@ -116,7 +116,7 @@
           "attempt": true,
           "success": true,
           "booster": "B1082",
-          "booster_flights": 26,
+          "booster_flights": 27,
           "flight_number": 27
         }
       ],
@@ -127,7 +127,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2ybQqgpAAEJmBB",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-      "last_updated": "2026-11-30T04:57:57Z",
+      "last_updated": "2026-11-30T06:50:16Z",
       "kind": "upcoming"
     },
     {
@@ -2483,8 +2483,8 @@
       "precision": "Second",
       "precision_abbrev": "SEC",
       "precise": true,
-      "status": "Launch in Flight",
-      "status_abbrev": "In Flight",
+      "status": "Launch Successful",
+      "status_abbrev": "Success",
       "confirmed": true,
       "confirmation_label": "SpaceX-listed",
       "pad": "Space Launch Complex 4E",
@@ -2501,7 +2501,7 @@
       "landing_detail": "The Falcon 9 first stage B1082 has landed on ASDS OCISLY after its 27th flight.",
       "landing_success": true,
       "booster": "B1082",
-      "booster_flights": 26,
+      "booster_flights": 27,
       "landing_stages": [
         {
           "type": "ASDS",
@@ -2512,7 +2512,7 @@
           "attempt": true,
           "success": true,
           "booster": "B1082",
-          "booster_flights": 26,
+          "booster_flights": 27,
           "flight_number": 27
         }
       ],
@@ -2523,7 +2523,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2ybQqgpAAEJmBB",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-      "last_updated": "2026-11-30T04:57:57Z",
+      "last_updated": "2026-11-30T06:50:16Z",
       "kind": "recent"
     },
     {
@@ -2996,7 +2996,7 @@
       "landing_detail": "The Falcon 9 first stage B1082 successfully landed on ASDS OCISLY after its 26th flight.",
       "landing_success": true,
       "booster": "B1082",
-      "booster_flights": 26,
+      "booster_flights": 27,
       "landing_stages": [
         {
           "type": "ASDS",
@@ -3007,7 +3007,7 @@
           "attempt": true,
           "success": true,
           "booster": "B1082",
-          "booster_flights": 26,
+          "booster_flights": 27,
           "flight_number": 26
         }
       ],
@@ -3460,7 +3460,7 @@
       "landing_detail": "The Falcon 9 first stage B1082 has landed on Landing Zone 4 after its 25th flight.",
       "landing_success": true,
       "booster": "B1082",
-      "booster_flights": 26,
+      "booster_flights": 27,
       "landing_stages": [
         {
           "type": "RTLS",
@@ -3471,7 +3471,7 @@
           "attempt": true,
           "success": true,
           "booster": "B1082",
-          "booster_flights": 26,
+          "booster_flights": 27,
           "flight_number": 25
         }
       ],
