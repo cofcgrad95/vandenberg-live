@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:15:47Z",
+  "generated_at": "2026-12-04T19:21:58Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -32,8 +32,8 @@
       "precision": "Minute",
       "precision_abbrev": "MIN",
       "precise": true,
-      "status": "Launch in Flight",
-      "status_abbrev": "In Flight",
+      "status": "Launch Successful",
+      "status_abbrev": "Success",
       "confirmed": true,
       "confirmation_label": "SpaceX-listed",
       "pad": "Space Launch Complex 40",
@@ -50,7 +50,7 @@
       "landing_detail": "The Falcon 9 first stage B1090 has landed back at the launch site after its 15th flight.",
       "landing_success": true,
       "booster": "B1090",
-      "booster_flights": 14,
+      "booster_flights": 15,
       "landing_stages": [
         {
           "type": "RTLS",
@@ -61,7 +61,7 @@
           "attempt": true,
           "success": true,
           "booster": "B1090",
-          "booster_flights": 14,
+          "booster_flights": 15,
           "flight_number": 15
         }
       ],
@@ -72,7 +72,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2VNlrbYvYNmMgM",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "last_updated": "2026-12-04T15:34:00Z",
+      "last_updated": "2026-12-04T18:58:58Z",
       "kind": "upcoming"
     },
     {
@@ -81,11 +81,11 @@
       "name": "NROL-132",
       "full_name": "Falcon 9 Block 5 | NROL-132",
       "vehicle": "Falcon 9 Block 5",
-      "net": "2026-12-04T20:17:56Z",
-      "window_start": "2026-12-04T20:02:00Z",
-      "window_end": "2026-12-04T23:02:00Z",
-      "precision": "Second",
-      "precision_abbrev": "SEC",
+      "net": "2026-12-05T19:48:00Z",
+      "window_start": "2026-12-05T19:48:00Z",
+      "window_end": "2026-12-05T22:48:00Z",
+      "precision": "Minute",
+      "precision_abbrev": "MIN",
       "precise": true,
       "status": "Go for Launch",
       "status_abbrev": "Go",
@@ -127,7 +127,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2kEmZgyAnXEyJk",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg",
-      "last_updated": "2026-12-04T14:48:31Z",
+      "last_updated": "2026-12-04T18:40:35Z",
       "kind": "upcoming"
     },
     {
@@ -2483,8 +2483,8 @@
       "precision": "Minute",
       "precision_abbrev": "MIN",
       "precise": true,
-      "status": "Launch in Flight",
-      "status_abbrev": "In Flight",
+      "status": "Launch Successful",
+      "status_abbrev": "Success",
       "confirmed": true,
       "confirmation_label": "SpaceX-listed",
       "pad": "Space Launch Complex 40",
@@ -2501,7 +2501,7 @@
       "landing_detail": "The Falcon 9 first stage B1090 has landed back at the launch site after its 15th flight.",
       "landing_success": true,
       "booster": "B1090",
-      "booster_flights": 14,
+      "booster_flights": 15,
       "landing_stages": [
         {
           "type": "RTLS",
@@ -2512,7 +2512,7 @@
           "attempt": true,
           "success": true,
           "booster": "B1090",
-          "booster_flights": 14,
+          "booster_flights": 15,
           "flight_number": 15
         }
       ],
@@ -2523,7 +2523,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2VNlrbYvYNmMgM",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "last_updated": "2026-12-04T15:34:00Z",
+      "last_updated": "2026-12-04T18:58:58Z",
       "kind": "recent"
     },
     {
