@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:30:42Z",
+  "generated_at": "2026-12-04T16:15:47Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -70,9 +70,9 @@
       "description": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation services. Operating in a unique mid-inclination orbit, CHORUS will be able to image day or night, regardless of weather conditions, with daily access of up to 95% of the coverage area. From an industry-leading 700km-wide imaging swath down to sub-metre high resolution, CHORUS will provide the most extensive and unrivaled Earth observation radar imaging capacity available on the market in a single mission.\r\n\r\nAlso on board this mission are 2 satellites from ICEYE and PECCY.",
       "spacex_url": "https://www.spacex.com/launches/mdachorus",
       "webcast_url": "https://x.com/i/broadcasts/2VNlrbYvYNmMgM",
-      "webcast_live": true,
+      "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "last_updated": "2026-12-04T13:36:13Z",
+      "last_updated": "2026-12-04T15:34:00Z",
       "kind": "upcoming"
     },
     {
@@ -127,7 +127,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2kEmZgyAnXEyJk",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg",
-      "last_updated": "2026-12-04T12:32:39Z",
+      "last_updated": "2026-12-04T14:48:31Z",
       "kind": "upcoming"
     },
     {
@@ -2521,9 +2521,9 @@
       "description": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation services. Operating in a unique mid-inclination orbit, CHORUS will be able to image day or night, regardless of weather conditions, with daily access of up to 95% of the coverage area. From an industry-leading 700km-wide imaging swath down to sub-metre high resolution, CHORUS will provide the most extensive and unrivaled Earth observation radar imaging capacity available on the market in a single mission.\r\n\r\nAlso on board this mission are 2 satellites from ICEYE and PECCY.",
       "spacex_url": "https://www.spacex.com/launches/mdachorus",
       "webcast_url": "https://x.com/i/broadcasts/2VNlrbYvYNmMgM",
-      "webcast_live": true,
+      "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "last_updated": "2026-12-04T13:36:13Z",
+      "last_updated": "2026-12-04T15:34:00Z",
       "kind": "recent"
     },
     {
@@ -2633,7 +2633,7 @@
       "webcast_url": "https://www.youtube.com/watch?v=p60kliiJUTs",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "last_updated": "2026-12-03T15:14:36Z",
+      "last_updated": "2026-12-04T15:14:21Z",
       "kind": "recent"
     },
     {
@@ -3592,7 +3592,7 @@
       "webcast_url": "https://www.youtube.com/watch?v=7ZiUbT1-djA",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20220301072106.jpeg",
-      "last_updated": "2026-12-03T15:14:32Z",
+      "last_updated": "2026-12-04T15:14:17Z",
       "kind": "recent"
     }
   ],
