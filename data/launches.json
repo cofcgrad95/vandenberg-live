@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:57:11Z",
+  "generated_at": "2026-12-05T19:07:48Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -26,9 +26,9 @@
       "name": "NROL-132",
       "full_name": "Falcon 9 Block 5 | NROL-132",
       "vehicle": "Falcon 9 Block 5",
-      "net": "2026-12-05T19:48:00Z",
+      "net": "2026-12-05T21:00:00Z",
       "window_start": "2026-12-05T19:48:00Z",
-      "window_end": "2026-12-05T22:48:00Z",
+      "window_end": "2026-12-05T23:48:00Z",
       "precision": "Minute",
       "precision_abbrev": "MIN",
       "precise": true,
@@ -72,7 +72,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2kEmZgyAnXEyJk",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg",
-      "last_updated": "2026-12-05T16:35:28Z",
+      "last_updated": "2026-12-05T18:59:31Z",
       "kind": "upcoming"
     },
     {
