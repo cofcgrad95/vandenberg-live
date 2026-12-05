@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:56:18Z",
+  "generated_at": "2026-12-05T23:54:52Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -32,8 +32,8 @@
       "precision": "Minute",
       "precision_abbrev": "MIN",
       "precise": true,
-      "status": "Launch in Flight",
-      "status_abbrev": "In Flight",
+      "status": "Launch Successful",
+      "status_abbrev": "Success",
       "confirmed": true,
       "confirmation_label": "SpaceX-listed",
       "pad": "Space Launch Complex 4E",
@@ -50,7 +50,7 @@
       "landing_detail": "The Falcon 9 first stage B1088 has landed on ASDS OCISLY after its 21st flight.",
       "landing_success": true,
       "booster": "B1088",
-      "booster_flights": 20,
+      "booster_flights": 21,
       "landing_stages": [
         {
           "type": "ASDS",
@@ -61,7 +61,7 @@
           "attempt": true,
           "success": true,
           "booster": "B1088",
-          "booster_flights": 20,
+          "booster_flights": 21,
           "flight_number": 21
         }
       ],
@@ -72,7 +72,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2kEmZgyAnXEyJk",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20261205204358.jpg",
-      "last_updated": "2026-12-05T22:00:29Z",
+      "last_updated": "2026-12-05T22:57:29Z",
       "kind": "upcoming"
     },
     {
@@ -2470,8 +2470,8 @@
       "precision": "Minute",
       "precision_abbrev": "MIN",
       "precise": true,
-      "status": "Launch in Flight",
-      "status_abbrev": "In Flight",
+      "status": "Launch Successful",
+      "status_abbrev": "Success",
       "confirmed": true,
       "confirmation_label": "SpaceX-listed",
       "pad": "Space Launch Complex 4E",
@@ -2488,7 +2488,7 @@
       "landing_detail": "The Falcon 9 first stage B1088 has landed on ASDS OCISLY after its 21st flight.",
       "landing_success": true,
       "booster": "B1088",
-      "booster_flights": 20,
+      "booster_flights": 21,
       "landing_stages": [
         {
           "type": "ASDS",
@@ -2499,7 +2499,7 @@
           "attempt": true,
           "success": true,
           "booster": "B1088",
-          "booster_flights": 20,
+          "booster_flights": 21,
           "flight_number": 21
         }
       ],
@@ -2510,7 +2510,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2kEmZgyAnXEyJk",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20261205204358.jpg",
-      "last_updated": "2026-12-05T22:00:29Z",
+      "last_updated": "2026-12-05T22:57:29Z",
       "kind": "recent"
     },
     {
@@ -3368,7 +3368,7 @@
       "landing_detail": "The Falcon 9 first stage B1088 has landed on ASDS OCISLY after its 20th flight.",
       "landing_success": true,
       "booster": "B1088",
-      "booster_flights": 20,
+      "booster_flights": 21,
       "landing_stages": [
         {
           "type": "ASDS",
@@ -3379,7 +3379,7 @@
           "attempt": true,
           "success": true,
           "booster": "B1088",
-          "booster_flights": 20,
+          "booster_flights": 21,
           "flight_number": 20
         }
       ],
