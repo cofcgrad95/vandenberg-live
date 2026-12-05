@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:06:05Z",
+  "generated_at": "2026-12-05T20:59:29Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -70,9 +70,9 @@
       "description": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
       "spacex_url": "https://www.spacex.com/launches/nrol132",
       "webcast_url": "https://x.com/i/broadcasts/2kEmZgyAnXEyJk",
-      "webcast_live": false,
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg",
-      "last_updated": "2026-12-05T18:59:31Z",
+      "webcast_live": true,
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20261205204358.jpg",
+      "last_updated": "2026-12-05T20:48:13Z",
       "kind": "upcoming"
     },
     {
