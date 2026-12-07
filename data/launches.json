@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:18:06Z",
+  "generated_at": "2026-12-07T20:38:21Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -32,8 +32,8 @@
       "precision": "Minute",
       "precision_abbrev": "MIN",
       "precise": true,
-      "status": "Launch in Flight",
-      "status_abbrev": "In Flight",
+      "status": "Launch Successful",
+      "status_abbrev": "Success",
       "confirmed": true,
       "confirmation_label": "SpaceX-listed",
       "pad": "Space Launch Complex 4E",
@@ -50,7 +50,7 @@
       "landing_detail": "The Falcon 9 first stage B1095 has landed on Landing Zone 4 after its 9th flight.",
       "landing_success": true,
       "booster": "B1095",
-      "booster_flights": 8,
+      "booster_flights": 9,
       "landing_stages": [
         {
           "type": "RTLS",
@@ -61,7 +61,7 @@
           "attempt": true,
           "success": true,
           "booster": "B1095",
-          "booster_flights": 8,
+          "booster_flights": 9,
           "flight_number": 9
         }
       ],
@@ -72,7 +72,7 @@
       "webcast_url": "https://www.youtube.com/watch?v=-vXedsRcBMI",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20241020164113.jpeg",
-      "last_updated": "2026-12-07T18:03:17Z",
+      "last_updated": "2026-12-07T19:54:10Z",
       "kind": "upcoming"
     },
     {
@@ -132,9 +132,9 @@
     },
     {
       "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
-      "slug": "falcon-9-block-5-ussf-xxx-th-4",
-      "name": "USSF-xxx (\"TH-4\")",
-      "full_name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
+      "slug": "falcon-9-block-5-ussf-321",
+      "name": "USSF-321",
+      "full_name": "Falcon 9 Block 5 | USSF-321",
       "vehicle": "Falcon 9 Block 5",
       "net": "2026-12-13T00:20:00Z",
       "window_start": "2026-12-13T00:20:00Z",
@@ -142,10 +142,10 @@
       "precision": "Minute",
       "precision_abbrev": "MIN",
       "precise": true,
-      "status": "To Be Confirmed",
-      "status_abbrev": "TBC",
-      "confirmed": false,
-      "confirmation_label": "Tentative",
+      "status": "Go for Launch",
+      "status_abbrev": "Go",
+      "confirmed": true,
+      "confirmation_label": "SpaceX-listed",
       "pad": "Space Launch Complex 4E",
       "pad_abbrev": "SLC-4E",
       "pad_latitude": "34.632",
@@ -157,32 +157,32 @@
       "landing_type": "Autonomous Spaceport Drone Ship",
       "landing_location": "Of Course I Still Love You",
       "landing_abbrev": "OCISLY",
-      "landing_detail": "The Falcon 9 first stage will land on ASDS OCISLY after its flight.",
+      "landing_detail": "The Falcon 9 first stage B1093 will land on ASDS OCISLY after its 19th flight.",
       "landing_success": null,
-      "booster": "Unknown F9",
-      "booster_flights": null,
+      "booster": "B1093",
+      "booster_flights": 18,
       "landing_stages": [
         {
           "type": "ASDS",
           "type_name": "Autonomous Spaceport Drone Ship",
           "location": "Of Course I Still Love You",
           "abbrev": "OCISLY",
-          "detail": "The Falcon 9 first stage will land on ASDS OCISLY after its flight.",
+          "detail": "The Falcon 9 first stage B1093 will land on ASDS OCISLY after its 19th flight.",
           "attempt": true,
           "success": null,
-          "booster": "Unknown F9",
-          "booster_flights": null,
-          "flight_number": null
+          "booster": "B1093",
+          "booster_flights": 18,
+          "flight_number": 19
         }
       ],
       "orbit": "Polar Orbit",
       "mission_type": "Government/Top Secret",
-      "description": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient tracking architecture.",
-      "spacex_url": null,
-      "webcast_url": null,
+      "description": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient tracking architecture.",
+      "spacex_url": "https://www.spacex.com/launches/ussf321",
+      "webcast_url": "https://x.com/i/broadcasts/2OdEeKlkKOygBk",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-      "last_updated": "2026-12-02T20:04:54Z",
+      "last_updated": "2026-12-07T20:37:26Z",
       "kind": "upcoming"
     },
     {
@@ -238,6 +238,61 @@
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
       "last_updated": "2026-12-07T18:11:29Z",
+      "kind": "upcoming"
+    },
+    {
+      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+      "slug": "falcon-9-block-5-starlink-group-15-21",
+      "name": "Starlink Group 15-21",
+      "full_name": "Falcon 9 Block 5 | Starlink Group 15-21",
+      "vehicle": "Falcon 9 Block 5",
+      "net": "2026-12-18T21:14:00Z",
+      "window_start": "2026-12-18T21:14:00Z",
+      "window_end": "2026-12-19T01:14:00Z",
+      "precision": "Minute",
+      "precision_abbrev": "MIN",
+      "precise": true,
+      "status": "Go for Launch",
+      "status_abbrev": "Go",
+      "confirmed": true,
+      "confirmation_label": "SpaceX-listed",
+      "pad": "Space Launch Complex 4E",
+      "pad_abbrev": "SLC-4E",
+      "pad_latitude": "34.632",
+      "pad_longitude": "-120.611",
+      "site": "vandenberg",
+      "site_name": "Vandenberg SFB",
+      "location_name": "Vandenberg SFB, CA, USA",
+      "landing": "OCISLY droneship",
+      "landing_type": "Autonomous Spaceport Drone Ship",
+      "landing_location": "Of Course I Still Love You",
+      "landing_abbrev": "OCISLY",
+      "landing_detail": "The Falcon 9 first stage B1081 will land on ASDS OCISLY after its 30th flight.",
+      "landing_success": null,
+      "booster": "B1081",
+      "booster_flights": 29,
+      "landing_stages": [
+        {
+          "type": "ASDS",
+          "type_name": "Autonomous Spaceport Drone Ship",
+          "location": "Of Course I Still Love You",
+          "abbrev": "OCISLY",
+          "detail": "The Falcon 9 first stage B1081 will land on ASDS OCISLY after its 30th flight.",
+          "attempt": true,
+          "success": null,
+          "booster": "B1081",
+          "booster_flights": 29,
+          "flight_number": 30
+        }
+      ],
+      "orbit": "Low Earth Orbit",
+      "mission_type": "Communications",
+      "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+      "spacex_url": "https://www.spacex.com/launches/sl-15-21",
+      "webcast_url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP",
+      "webcast_live": false,
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
+      "last_updated": "2026-12-07T20:22:38Z",
       "kind": "upcoming"
     },
     {
@@ -390,61 +445,6 @@
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg",
       "last_updated": "2026-11-20T18:32:25Z",
-      "kind": "upcoming"
-    },
-    {
-      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-      "slug": "falcon-9-block-5-starlink-group-15-21",
-      "name": "Starlink Group 15-21",
-      "full_name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "vehicle": "Falcon 9 Block 5",
-      "net": "2026-12-31T00:00:00Z",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "precision": "Month",
-      "precision_abbrev": "M",
-      "precise": false,
-      "status": "To Be Determined",
-      "status_abbrev": "TBD",
-      "confirmed": false,
-      "confirmation_label": "Tentative",
-      "pad": "Space Launch Complex 4E",
-      "pad_abbrev": "SLC-4E",
-      "pad_latitude": "34.632",
-      "pad_longitude": "-120.611",
-      "site": "vandenberg",
-      "site_name": "Vandenberg SFB",
-      "location_name": "Vandenberg SFB, CA, USA",
-      "landing": "OCISLY droneship",
-      "landing_type": "Autonomous Spaceport Drone Ship",
-      "landing_location": "Of Course I Still Love You",
-      "landing_abbrev": "OCISLY",
-      "landing_detail": "The Falcon 9 first stage will land on ASDS OCISLY after its flight.",
-      "landing_success": null,
-      "booster": "Unknown F9",
-      "booster_flights": null,
-      "landing_stages": [
-        {
-          "type": "ASDS",
-          "type_name": "Autonomous Spaceport Drone Ship",
-          "location": "Of Course I Still Love You",
-          "abbrev": "OCISLY",
-          "detail": "The Falcon 9 first stage will land on ASDS OCISLY after its flight.",
-          "attempt": true,
-          "success": null,
-          "booster": "Unknown F9",
-          "booster_flights": null,
-          "flight_number": null
-        }
-      ],
-      "orbit": "Low Earth Orbit",
-      "mission_type": "Communications",
-      "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-      "spacex_url": "https://www.spacex.com/launches/sl-15-21",
-      "webcast_url": "https://x.com/i/broadcasts/1aJbdEgvmWaKX",
-      "webcast_live": false,
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-      "last_updated": "2026-11-20T18:33:02Z",
       "kind": "upcoming"
     },
     {
@@ -2483,8 +2483,8 @@
       "precision": "Minute",
       "precision_abbrev": "MIN",
       "precise": true,
-      "status": "Launch in Flight",
-      "status_abbrev": "In Flight",
+      "status": "Launch Successful",
+      "status_abbrev": "Success",
       "confirmed": true,
       "confirmation_label": "SpaceX-listed",
       "pad": "Space Launch Complex 4E",
@@ -2501,7 +2501,7 @@
       "landing_detail": "The Falcon 9 first stage B1095 has landed on Landing Zone 4 after its 9th flight.",
       "landing_success": true,
       "booster": "B1095",
-      "booster_flights": 8,
+      "booster_flights": 9,
       "landing_stages": [
         {
           "type": "RTLS",
@@ -2512,7 +2512,7 @@
           "attempt": true,
           "success": true,
           "booster": "B1095",
-          "booster_flights": 8,
+          "booster_flights": 9,
           "flight_number": 9
         }
       ],
@@ -2523,7 +2523,7 @@
       "webcast_url": "https://www.youtube.com/watch?v=-vXedsRcBMI",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20241020164113.jpeg",
-      "last_updated": "2026-12-07T18:03:17Z",
+      "last_updated": "2026-12-07T19:54:10Z",
       "kind": "recent"
     },
     {
@@ -3051,7 +3051,7 @@
       "landing_detail": "The Falcon 9 first stage B1095 has landed on ASDS OCISLY after its 8th flight.",
       "landing_success": true,
       "booster": "B1095",
-      "booster_flights": 8,
+      "booster_flights": 9,
       "landing_stages": [
         {
           "type": "ASDS",
@@ -3062,7 +3062,7 @@
           "attempt": true,
           "success": true,
           "booster": "B1095",
-          "booster_flights": 8,
+          "booster_flights": 9,
           "flight_number": 8
         }
       ],
