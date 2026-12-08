@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:15:42Z",
+  "generated_at": "2026-12-08T20:21:07Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -72,7 +72,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2kEKJMMMkmNnPq",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "last_updated": "2026-12-04T05:36:02Z",
+      "last_updated": "2026-12-08T19:29:38Z",
       "kind": "upcoming"
     },
     {
@@ -102,22 +102,22 @@
       "landing_type": "Autonomous Spaceport Drone Ship",
       "landing_location": "Of Course I Still Love You",
       "landing_abbrev": "OCISLY",
-      "landing_detail": "The Falcon 9 first stage B1093 will land on ASDS OCISLY after its 19th flight.",
+      "landing_detail": "The Falcon 9 first stage B1103 will land on ASDS OCISLY after its 8th flight.",
       "landing_success": null,
-      "booster": "B1093",
-      "booster_flights": 18,
+      "booster": "B1103",
+      "booster_flights": 7,
       "landing_stages": [
         {
           "type": "ASDS",
           "type_name": "Autonomous Spaceport Drone Ship",
           "location": "Of Course I Still Love You",
           "abbrev": "OCISLY",
-          "detail": "The Falcon 9 first stage B1093 will land on ASDS OCISLY after its 19th flight.",
+          "detail": "The Falcon 9 first stage B1103 will land on ASDS OCISLY after its 8th flight.",
           "attempt": true,
           "success": null,
-          "booster": "B1093",
-          "booster_flights": 18,
-          "flight_number": 19
+          "booster": "B1103",
+          "booster_flights": 7,
+          "flight_number": 8
         }
       ],
       "orbit": "Polar Orbit",
@@ -127,7 +127,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2OdEeKlkKOygBk",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-      "last_updated": "2026-12-07T20:43:25Z",
+      "last_updated": "2026-12-08T20:17:20Z",
       "kind": "upcoming"
     },
     {
@@ -238,6 +238,61 @@
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
       "last_updated": "2026-12-07T20:22:38Z",
+      "kind": "upcoming"
+    },
+    {
+      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+      "slug": "falcon-9-block-5-starlink-group-15-19",
+      "name": "Starlink Group 15-19",
+      "full_name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "vehicle": "Falcon 9 Block 5",
+      "net": "2026-12-21T20:30:00Z",
+      "window_start": "2026-12-21T20:30:00Z",
+      "window_end": "2026-12-22T00:30:00Z",
+      "precision": "Minute",
+      "precision_abbrev": "MIN",
+      "precise": true,
+      "status": "Go for Launch",
+      "status_abbrev": "Go",
+      "confirmed": true,
+      "confirmation_label": "SpaceX-listed",
+      "pad": "Space Launch Complex 4E",
+      "pad_abbrev": "SLC-4E",
+      "pad_latitude": "34.632",
+      "pad_longitude": "-120.611",
+      "site": "vandenberg",
+      "site_name": "Vandenberg SFB",
+      "location_name": "Vandenberg SFB, CA, USA",
+      "landing": "OCISLY droneship",
+      "landing_type": "Autonomous Spaceport Drone Ship",
+      "landing_location": "Of Course I Still Love You",
+      "landing_abbrev": "OCISLY",
+      "landing_detail": "The Falcon 9 first stage B1095 will land on ASDS OCISLY after its 10th flight.",
+      "landing_success": null,
+      "booster": "B1095",
+      "booster_flights": 9,
+      "landing_stages": [
+        {
+          "type": "ASDS",
+          "type_name": "Autonomous Spaceport Drone Ship",
+          "location": "Of Course I Still Love You",
+          "abbrev": "OCISLY",
+          "detail": "The Falcon 9 first stage B1095 will land on ASDS OCISLY after its 10th flight.",
+          "attempt": true,
+          "success": null,
+          "booster": "B1095",
+          "booster_flights": 9,
+          "flight_number": null
+        }
+      ],
+      "orbit": "Low Earth Orbit",
+      "mission_type": "Communications",
+      "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+      "spacex_url": "https://www.spacex.com/launches/sl-15-19",
+      "webcast_url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa",
+      "webcast_live": false,
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
+      "last_updated": "2026-12-08T20:17:46Z",
       "kind": "upcoming"
     },
     {
@@ -2413,48 +2468,6 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/f9_liftoff_from_image_20240621050513.jpeg",
       "last_updated": "2024-07-02T20:27:11Z",
       "kind": "upcoming"
-    },
-    {
-      "id": "ce1317de-ec94-4479-9b28-38ebf11f13ae",
-      "slug": "falcon-9-block-5-telesat-lightspeed-1",
-      "name": "Telesat Lightspeed 1",
-      "full_name": "Falcon 9 Block 5 | Telesat Lightspeed 1",
-      "vehicle": "Falcon 9 Block 5",
-      "net": "2027-09-30T00:00:00Z",
-      "window_start": "2027-09-30T00:00:00Z",
-      "window_end": "2027-09-30T00:00:00Z",
-      "precision": "Quarter 3",
-      "precision_abbrev": "Q3",
-      "precise": false,
-      "status": "To Be Determined",
-      "status_abbrev": "TBD",
-      "confirmed": false,
-      "confirmation_label": "Tentative",
-      "pad": "Unknown Pad",
-      "pad_abbrev": "Unknown Pad",
-      "pad_latitude": "28.458",
-      "pad_longitude": "-80.528",
-      "site": "florida",
-      "site_name": "Florida",
-      "location_name": "Cape Canaveral SFS, FL, USA",
-      "landing": null,
-      "landing_type": null,
-      "landing_location": null,
-      "landing_abbrev": null,
-      "landing_detail": null,
-      "landing_success": null,
-      "booster": null,
-      "booster_flights": null,
-      "landing_stages": [],
-      "orbit": "Low Earth Orbit",
-      "mission_type": "Communications",
-      "description": "First two satellites manufactured by MDA for Canadian satellite operator Telesat's Lightspeed constellation.",
-      "spacex_url": null,
-      "webcast_url": null,
-      "webcast_live": false,
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "last_updated": "2026-10-29T21:54:01Z",
-      "kind": "upcoming"
     }
   ],
   "recent": [
@@ -3586,7 +3599,7 @@
   "counts": {
     "upcoming": 50,
     "recent": 20,
-    "upcoming_vandenberg": 16,
+    "upcoming_vandenberg": 17,
     "recent_vandenberg": 14
   }
 }
