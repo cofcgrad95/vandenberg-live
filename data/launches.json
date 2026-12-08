@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:29:50Z",
+  "generated_at": "2026-12-08T16:19:22Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -20,61 +20,6 @@
     "Visibility from Rosamond or Moorpark, CA is never promised."
   ],
   "upcoming": [
-    {
-      "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
-      "slug": "falcon-9-block-5-oneweb-21",
-      "name": "OneWeb 21",
-      "full_name": "Falcon 9 Block 5 | OneWeb 21",
-      "vehicle": "Falcon 9 Block 5",
-      "net": "2026-12-07T15:50:00Z",
-      "window_start": "2026-12-07T15:50:00Z",
-      "window_end": "2026-12-07T15:50:00Z",
-      "precision": "Minute",
-      "precision_abbrev": "MIN",
-      "precise": true,
-      "status": "Launch Successful",
-      "status_abbrev": "Success",
-      "confirmed": true,
-      "confirmation_label": "SpaceX-listed",
-      "pad": "Space Launch Complex 4E",
-      "pad_abbrev": "SLC-4E",
-      "pad_latitude": "34.632",
-      "pad_longitude": "-120.611",
-      "site": "vandenberg",
-      "site_name": "Vandenberg SFB",
-      "location_name": "Vandenberg SFB, CA, USA",
-      "landing": "LZ-4",
-      "landing_type": "Return to Launch Site",
-      "landing_location": "Landing Zone 4",
-      "landing_abbrev": "LZ-4",
-      "landing_detail": "The Falcon 9 first stage B1095 has landed on Landing Zone 4 after its 9th flight.",
-      "landing_success": true,
-      "booster": "B1095",
-      "booster_flights": 9,
-      "landing_stages": [
-        {
-          "type": "RTLS",
-          "type_name": "Return to Launch Site",
-          "location": "Landing Zone 4",
-          "abbrev": "LZ-4",
-          "detail": "The Falcon 9 first stage B1095 has landed on Landing Zone 4 after its 9th flight.",
-          "attempt": true,
-          "success": true,
-          "booster": "B1095",
-          "booster_flights": 9,
-          "flight_number": 9
-        }
-      ],
-      "orbit": "Polar Orbit",
-      "mission_type": "Communications",
-      "description": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
-      "spacex_url": "https://www.spacex.com/launches/oneweblaunch21",
-      "webcast_url": "https://www.youtube.com/watch?v=-vXedsRcBMI",
-      "webcast_live": false,
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20241020164113.jpeg",
-      "last_updated": "2026-12-08T02:30:14Z",
-      "kind": "upcoming"
-    },
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
       "slug": "falcon-9-block-5-nrol-53",
@@ -2468,6 +2413,48 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/f9_liftoff_from_image_20240621050513.jpeg",
       "last_updated": "2024-07-02T20:27:11Z",
       "kind": "upcoming"
+    },
+    {
+      "id": "ce1317de-ec94-4479-9b28-38ebf11f13ae",
+      "slug": "falcon-9-block-5-telesat-lightspeed-1",
+      "name": "Telesat Lightspeed 1",
+      "full_name": "Falcon 9 Block 5 | Telesat Lightspeed 1",
+      "vehicle": "Falcon 9 Block 5",
+      "net": "2027-09-30T00:00:00Z",
+      "window_start": "2027-09-30T00:00:00Z",
+      "window_end": "2027-09-30T00:00:00Z",
+      "precision": "Quarter 3",
+      "precision_abbrev": "Q3",
+      "precise": false,
+      "status": "To Be Determined",
+      "status_abbrev": "TBD",
+      "confirmed": false,
+      "confirmation_label": "Tentative",
+      "pad": "Unknown Pad",
+      "pad_abbrev": "Unknown Pad",
+      "pad_latitude": "28.458",
+      "pad_longitude": "-80.528",
+      "site": "florida",
+      "site_name": "Florida",
+      "location_name": "Cape Canaveral SFS, FL, USA",
+      "landing": null,
+      "landing_type": null,
+      "landing_location": null,
+      "landing_abbrev": null,
+      "landing_detail": null,
+      "landing_success": null,
+      "booster": null,
+      "booster_flights": null,
+      "landing_stages": [],
+      "orbit": "Low Earth Orbit",
+      "mission_type": "Communications",
+      "description": "First two satellites manufactured by MDA for Canadian satellite operator Telesat's Lightspeed constellation.",
+      "spacex_url": null,
+      "webcast_url": null,
+      "webcast_live": false,
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+      "last_updated": "2026-10-29T21:54:01Z",
+      "kind": "upcoming"
     }
   ],
   "recent": [
@@ -2743,7 +2730,7 @@
       "webcast_url": "https://www.youtube.com/watch?v=p60kliiJUTs",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "last_updated": "2026-12-07T15:08:39Z",
+      "last_updated": "2026-12-08T15:05:42Z",
       "kind": "recent"
     },
     {
@@ -3599,7 +3586,7 @@
   "counts": {
     "upcoming": 50,
     "recent": 20,
-    "upcoming_vandenberg": 17,
+    "upcoming_vandenberg": 16,
     "recent_vandenberg": 14
   }
 }
