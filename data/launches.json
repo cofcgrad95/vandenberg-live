@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T20:21:07Z",
+  "generated_at": "2026-12-08T23:13:16Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -282,7 +282,7 @@
           "success": null,
           "booster": "B1095",
           "booster_flights": 9,
-          "flight_number": null
+          "flight_number": 10
         }
       ],
       "orbit": "Low Earth Orbit",
@@ -292,7 +292,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-      "last_updated": "2026-12-08T20:17:46Z",
+      "last_updated": "2026-12-08T20:23:26Z",
       "kind": "upcoming"
     },
     {
