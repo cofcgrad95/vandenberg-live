@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T05:56:41Z",
+  "generated_at": "2026-12-10T08:12:35Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -72,7 +72,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2kEKJMMMkmNnPq",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "last_updated": "2026-12-08T23:57:29Z",
+      "last_updated": "2026-12-10T06:02:30Z",
       "kind": "upcoming"
     },
     {
@@ -127,7 +127,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2OdEeKlkKOygBk",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-      "last_updated": "2026-12-08T20:17:20Z",
+      "last_updated": "2026-12-10T06:02:31Z",
       "kind": "upcoming"
     },
     {
