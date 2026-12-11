@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T14:56:57Z",
+  "generated_at": "2026-12-11T16:44:26Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -32,8 +32,8 @@
       "precision": "Second",
       "precision_abbrev": "SEC",
       "precise": true,
-      "status": "Launch in Flight",
-      "status_abbrev": "In Flight",
+      "status": "Launch Successful",
+      "status_abbrev": "Success",
       "confirmed": true,
       "confirmation_label": "SpaceX-listed",
       "pad": "Space Launch Complex 4E",
@@ -50,7 +50,7 @@
       "landing_detail": "The Falcon 9 first stage B1097 has landed on Landing Zone 4 after its 15th flight.",
       "landing_success": true,
       "booster": "B1097",
-      "booster_flights": 14,
+      "booster_flights": 15,
       "landing_stages": [
         {
           "type": "RTLS",
@@ -61,7 +61,7 @@
           "attempt": true,
           "success": true,
           "booster": "B1097",
-          "booster_flights": 14,
+          "booster_flights": 15,
           "flight_number": 15
         }
       ],
@@ -72,7 +72,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2rJRYjqaenZgAn",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "last_updated": "2026-12-11T14:20:23Z",
+      "last_updated": "2026-12-11T15:41:41Z",
       "kind": "upcoming"
     },
     {
@@ -2496,8 +2496,8 @@
       "precision": "Second",
       "precision_abbrev": "SEC",
       "precise": true,
-      "status": "Launch in Flight",
-      "status_abbrev": "In Flight",
+      "status": "Launch Successful",
+      "status_abbrev": "Success",
       "confirmed": true,
       "confirmation_label": "SpaceX-listed",
       "pad": "Space Launch Complex 4E",
@@ -2514,7 +2514,7 @@
       "landing_detail": "The Falcon 9 first stage B1097 has landed on Landing Zone 4 after its 15th flight.",
       "landing_success": true,
       "booster": "B1097",
-      "booster_flights": 14,
+      "booster_flights": 15,
       "landing_stages": [
         {
           "type": "RTLS",
@@ -2525,7 +2525,7 @@
           "attempt": true,
           "success": true,
           "booster": "B1097",
-          "booster_flights": 14,
+          "booster_flights": 15,
           "flight_number": 15
         }
       ],
@@ -2536,7 +2536,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2rJRYjqaenZgAn",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "last_updated": "2026-12-11T14:20:23Z",
+      "last_updated": "2026-12-11T15:41:41Z",
       "kind": "recent"
     },
     {
@@ -2811,7 +2811,7 @@
       "webcast_url": "https://www.youtube.com/watch?v=p60kliiJUTs",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "last_updated": "2026-12-10T15:04:43Z",
+      "last_updated": "2026-12-11T15:06:24Z",
       "kind": "recent"
     },
     {
@@ -2899,7 +2899,7 @@
       "landing_detail": "The Falcon 9 first stage B1097 has landed on Landing Zone 4 after its 14th flight.",
       "landing_success": true,
       "booster": "B1097",
-      "booster_flights": 14,
+      "booster_flights": 15,
       "landing_stages": [
         {
           "type": "RTLS",
@@ -2910,7 +2910,7 @@
           "attempt": true,
           "success": true,
           "booster": "B1097",
-          "booster_flights": 14,
+          "booster_flights": 15,
           "flight_number": 14
         }
       ],
