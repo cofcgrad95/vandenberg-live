@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:18:47Z",
+  "generated_at": "2026-12-11T02:58:17Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -69,10 +69,10 @@
       "mission_type": "Government/Top Secret",
       "description": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
       "spacex_url": "https://www.spacex.com/launches/nrol53",
-      "webcast_url": "https://x.com/i/broadcasts/2kEKJMMMkmNnPq",
+      "webcast_url": "https://x.com/i/broadcasts/2rJRYjqaenZgAn",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "last_updated": "2026-12-10T14:52:23Z",
+      "last_updated": "2026-12-11T02:25:38Z",
       "kind": "upcoming"
     },
     {
@@ -301,16 +301,16 @@
       "name": "Starlink Group 15-19",
       "full_name": "Falcon 9 Block 5 | Starlink Group 15-19",
       "vehicle": "Falcon 9 Block 5",
-      "net": "2026-12-22T00:00:00Z",
-      "window_start": "2026-12-22T00:00:00Z",
-      "window_end": "2026-12-22T00:00:00Z",
-      "precision": "Day",
-      "precision_abbrev": "DAY",
-      "precise": false,
-      "status": "To Be Determined",
-      "status_abbrev": "TBD",
-      "confirmed": false,
-      "confirmation_label": "Tentative",
+      "net": "2026-12-22T20:16:00Z",
+      "window_start": "2026-12-22T20:16:00Z",
+      "window_end": "2026-12-23T00:16:00Z",
+      "precision": "Minute",
+      "precision_abbrev": "MIN",
+      "precise": true,
+      "status": "Go for Launch",
+      "status_abbrev": "Go",
+      "confirmed": true,
+      "confirmation_label": "SpaceX-listed",
       "pad": "Space Launch Complex 4E",
       "pad_abbrev": "SLC-4E",
       "pad_latitude": "34.632",
@@ -347,7 +347,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-      "last_updated": "2026-12-10T15:05:12Z",
+      "last_updated": "2026-12-11T02:27:41Z",
       "kind": "upcoming"
     },
     {
