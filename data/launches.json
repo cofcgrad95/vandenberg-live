@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:41:19Z",
+  "generated_at": "2026-12-12T05:44:25Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -132,9 +132,9 @@
     },
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-      "slug": "falcon-9-block-5-ussf-xxx-r-8",
-      "name": "USSF-xxx (\"R-8\")",
-      "full_name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
+      "slug": "falcon-9-block-5-ussf-491",
+      "name": "USSF-491",
+      "full_name": "Falcon 9 Block 5 | USSF-491",
       "vehicle": "Falcon 9 Block 5",
       "net": "2026-12-17T02:21:00Z",
       "window_start": "2026-12-17T02:21:00Z",
@@ -142,10 +142,10 @@
       "precision": "Minute",
       "precision_abbrev": "MIN",
       "precise": true,
-      "status": "To Be Confirmed",
-      "status_abbrev": "TBC",
-      "confirmed": false,
-      "confirmation_label": "Tentative",
+      "status": "Go for Launch",
+      "status_abbrev": "Go",
+      "confirmed": true,
+      "confirmation_label": "SpaceX-listed",
       "pad": "Space Launch Complex 4E",
       "pad_abbrev": "SLC-4E",
       "pad_latitude": "34.632",
@@ -157,32 +157,32 @@
       "landing_type": "Autonomous Spaceport Drone Ship",
       "landing_location": "Of Course I Still Love You",
       "landing_abbrev": "OCISLY",
-      "landing_detail": "The Falcon 9 first stage will land on ASDS OCISLY after its flight.",
+      "landing_detail": "The Falcon 9 first stage B1093 will land on ASDS OCISLY after its 19th flight.",
       "landing_success": null,
-      "booster": "Unknown F9",
-      "booster_flights": null,
+      "booster": "B1093",
+      "booster_flights": 18,
       "landing_stages": [
         {
           "type": "ASDS",
           "type_name": "Autonomous Spaceport Drone Ship",
           "location": "Of Course I Still Love You",
           "abbrev": "OCISLY",
-          "detail": "The Falcon 9 first stage will land on ASDS OCISLY after its flight.",
+          "detail": "The Falcon 9 first stage B1093 will land on ASDS OCISLY after its 19th flight.",
           "attempt": true,
           "success": null,
-          "booster": "Unknown F9",
-          "booster_flights": null,
-          "flight_number": null
+          "booster": "B1093",
+          "booster_flights": 18,
+          "flight_number": 19
         }
       ],
       "orbit": "Low Earth Orbit",
       "mission_type": "Government/Top Secret",
-      "description": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
-      "spacex_url": null,
-      "webcast_url": null,
+      "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
+      "spacex_url": "https://www.spacex.com/launches/ussf491",
+      "webcast_url": "https://x.com/i/broadcasts/2lgXAnpmAebLqr",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-      "last_updated": "2026-12-10T22:32:10Z",
+      "last_updated": "2026-12-12T05:23:28Z",
       "kind": "upcoming"
     },
     {
