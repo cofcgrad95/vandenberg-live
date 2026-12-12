@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:20:15Z",
+  "generated_at": "2026-12-12T13:33:43Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -127,7 +127,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2OdEeKlkKOygBk",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-      "last_updated": "2026-12-11T23:41:20Z",
+      "last_updated": "2026-12-12T12:29:22Z",
       "kind": "upcoming"
     },
     {
@@ -182,7 +182,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2lgXAnpmAebLqr",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-      "last_updated": "2026-12-12T05:23:28Z",
+      "last_updated": "2026-12-12T12:29:23Z",
       "kind": "upcoming"
     },
     {
@@ -237,7 +237,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2LPQLRpKyvnjvj",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "last_updated": "2026-12-10T14:52:24Z",
+      "last_updated": "2026-12-12T12:29:25Z",
       "kind": "upcoming"
     },
     {
@@ -347,7 +347,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-      "last_updated": "2026-12-11T02:27:41Z",
+      "last_updated": "2026-12-12T12:29:26Z",
       "kind": "upcoming"
     },
     {
