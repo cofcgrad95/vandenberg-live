@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T03:52:10Z",
+  "generated_at": "2026-12-14T06:03:03Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -32,8 +32,8 @@
       "precision": "Second",
       "precision_abbrev": "SEC",
       "precise": true,
-      "status": "Launch in Flight",
-      "status_abbrev": "In Flight",
+      "status": "Launch Successful",
+      "status_abbrev": "Success",
       "confirmed": true,
       "confirmation_label": "SpaceX-listed",
       "pad": "Space Launch Complex 4E",
@@ -50,7 +50,7 @@
       "landing_detail": "The Falcon 9 first stage B1103 has landed on ASDS OCISLY after its 8th flight.",
       "landing_success": true,
       "booster": "B1103",
-      "booster_flights": 7,
+      "booster_flights": 8,
       "landing_stages": [
         {
           "type": "ASDS",
@@ -61,7 +61,7 @@
           "attempt": true,
           "success": true,
           "booster": "B1103",
-          "booster_flights": 7,
+          "booster_flights": 8,
           "flight_number": 8
         }
       ],
@@ -72,7 +72,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2OdEeKlkKOygBk",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-      "last_updated": "2026-12-14T02:30:51Z",
+      "last_updated": "2026-12-14T05:14:29Z",
       "kind": "upcoming"
     },
     {
@@ -2470,8 +2470,8 @@
       "precision": "Second",
       "precision_abbrev": "SEC",
       "precise": true,
-      "status": "Launch in Flight",
-      "status_abbrev": "In Flight",
+      "status": "Launch Successful",
+      "status_abbrev": "Success",
       "confirmed": true,
       "confirmation_label": "SpaceX-listed",
       "pad": "Space Launch Complex 4E",
@@ -2488,7 +2488,7 @@
       "landing_detail": "The Falcon 9 first stage B1103 has landed on ASDS OCISLY after its 8th flight.",
       "landing_success": true,
       "booster": "B1103",
-      "booster_flights": 7,
+      "booster_flights": 8,
       "landing_stages": [
         {
           "type": "ASDS",
@@ -2499,7 +2499,7 @@
           "attempt": true,
           "success": true,
           "booster": "B1103",
-          "booster_flights": 7,
+          "booster_flights": 8,
           "flight_number": 8
         }
       ],
@@ -2510,7 +2510,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2OdEeKlkKOygBk",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-      "last_updated": "2026-12-14T02:30:51Z",
+      "last_updated": "2026-12-14T05:14:29Z",
       "kind": "recent"
     },
     {
@@ -3093,7 +3093,7 @@
       "landing_detail": "The Falcon 9 first stage B1103 has landed on ASDS OCISLY after its 7th flight.",
       "landing_success": true,
       "booster": "B1103",
-      "booster_flights": 7,
+      "booster_flights": 8,
       "landing_stages": [
         {
           "type": "ASDS",
@@ -3104,7 +3104,7 @@
           "attempt": true,
           "success": true,
           "booster": "B1103",
-          "booster_flights": 7,
+          "booster_flights": 8,
           "flight_number": 7
         }
       ],
