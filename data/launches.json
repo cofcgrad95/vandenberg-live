@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:32:41Z",
+  "generated_at": "2026-12-15T20:33:15Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -197,10 +197,10 @@
       "precision": "Minute",
       "precision_abbrev": "MIN",
       "precise": true,
-      "status": "To Be Confirmed",
-      "status_abbrev": "TBC",
-      "confirmed": false,
-      "confirmation_label": "Tentative",
+      "status": "Go for Launch",
+      "status_abbrev": "Go",
+      "confirmed": true,
+      "confirmation_label": "SpaceX-listed",
       "pad": "Orbital Launch Pad 2",
       "pad_abbrev": "Orbital Launch Pad 2",
       "pad_latitude": "25.99677",
@@ -237,7 +237,7 @@
       "webcast_url": null,
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
-      "last_updated": "2026-12-15T17:29:55Z",
+      "last_updated": "2026-12-15T18:57:17Z",
       "kind": "upcoming"
     },
     {
