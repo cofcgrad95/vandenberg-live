@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:51:42Z",
+  "generated_at": "2026-12-16T16:53:43Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -26,11 +26,11 @@
       "name": "USSF-491",
       "full_name": "Falcon 9 Block 5 | USSF-491",
       "vehicle": "Falcon 9 Block 5",
-      "net": "2026-12-17T02:21:00Z",
+      "net": "2026-12-17T02:25:37Z",
       "window_start": "2026-12-17T02:21:00Z",
       "window_end": "2026-12-17T06:21:00Z",
-      "precision": "Minute",
-      "precision_abbrev": "MIN",
+      "precision": "Second",
+      "precision_abbrev": "SEC",
       "precise": true,
       "status": "Go for Launch",
       "status_abbrev": "Go",
@@ -72,7 +72,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2lgXAnpmAebLqr",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-      "last_updated": "2026-12-13T22:28:44Z",
+      "last_updated": "2026-12-16T16:43:39Z",
       "kind": "upcoming"
     },
     {
@@ -182,7 +182,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-      "last_updated": "2026-12-13T22:29:21Z",
+      "last_updated": "2026-12-16T16:35:21Z",
       "kind": "upcoming"
     },
     {
