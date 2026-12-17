@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:04:37Z",
+  "generated_at": "2026-12-17T14:07:25Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -70,9 +70,9 @@
       "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
       "spacex_url": "https://www.spacex.com/launches/ussf491",
       "webcast_url": "https://x.com/i/broadcasts/2lgXAnpmAebLqr",
-      "webcast_live": true,
+      "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-      "last_updated": "2026-12-17T07:56:44Z",
+      "last_updated": "2026-12-17T13:42:21Z",
       "kind": "upcoming"
     },
     {
@@ -2508,9 +2508,9 @@
       "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
       "spacex_url": "https://www.spacex.com/launches/ussf491",
       "webcast_url": "https://x.com/i/broadcasts/2lgXAnpmAebLqr",
-      "webcast_live": true,
+      "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-      "last_updated": "2026-12-17T07:56:44Z",
+      "last_updated": "2026-12-17T13:42:21Z",
       "kind": "recent"
     },
     {
