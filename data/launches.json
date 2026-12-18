@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:52:46Z",
+  "generated_at": "2026-12-18T07:16:31Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -20,61 +20,6 @@
     "Visibility from Rosamond or Moorpark, CA is never promised."
   ],
   "upcoming": [
-    {
-      "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-      "slug": "falcon-9-block-5-ussf-491",
-      "name": "USSF-491",
-      "full_name": "Falcon 9 Block 5 | USSF-491",
-      "vehicle": "Falcon 9 Block 5",
-      "net": "2026-12-17T06:19:16Z",
-      "window_start": "2026-12-17T02:21:00Z",
-      "window_end": "2026-12-17T06:21:00Z",
-      "precision": "Second",
-      "precision_abbrev": "SEC",
-      "precise": true,
-      "status": "Launch Successful",
-      "status_abbrev": "Success",
-      "confirmed": true,
-      "confirmation_label": "SpaceX-listed",
-      "pad": "Space Launch Complex 4E",
-      "pad_abbrev": "SLC-4E",
-      "pad_latitude": "34.632",
-      "pad_longitude": "-120.611",
-      "site": "vandenberg",
-      "site_name": "Vandenberg SFB",
-      "location_name": "Vandenberg SFB, CA, USA",
-      "landing": "OCISLY droneship",
-      "landing_type": "Autonomous Spaceport Drone Ship",
-      "landing_location": "Of Course I Still Love You",
-      "landing_abbrev": "OCISLY",
-      "landing_detail": "The Falcon 9 first stage B1093 has landed on ASDS OCISLY after its 19th flight.",
-      "landing_success": true,
-      "booster": "B1093",
-      "booster_flights": 19,
-      "landing_stages": [
-        {
-          "type": "ASDS",
-          "type_name": "Autonomous Spaceport Drone Ship",
-          "location": "Of Course I Still Love You",
-          "abbrev": "OCISLY",
-          "detail": "The Falcon 9 first stage B1093 has landed on ASDS OCISLY after its 19th flight.",
-          "attempt": true,
-          "success": true,
-          "booster": "B1093",
-          "booster_flights": 19,
-          "flight_number": 19
-        }
-      ],
-      "orbit": "Low Earth Orbit",
-      "mission_type": "Government/Top Secret",
-      "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
-      "spacex_url": "https://www.spacex.com/launches/ussf491",
-      "webcast_url": "https://x.com/i/broadcasts/2lgXAnpmAebLqr",
-      "webcast_live": false,
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-      "last_updated": "2026-12-17T13:42:21Z",
-      "kind": "upcoming"
-    },
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
       "slug": "falcon-9-block-5-amazon-leo-lf-04",
@@ -2455,6 +2400,61 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
       "last_updated": "2026-09-30T06:42:53Z",
       "kind": "upcoming"
+    },
+    {
+      "id": "2b33643b-681b-4616-96a2-f1e986e03615",
+      "slug": "falcon-9-block-5-sicral-3b",
+      "name": "SICRAL 3B",
+      "full_name": "Falcon 9 Block 5 | SICRAL 3B",
+      "vehicle": "Falcon 9 Block 5",
+      "net": "2027-11-30T00:00:00Z",
+      "window_start": "2027-11-30T00:00:00Z",
+      "window_end": "2027-11-30T00:00:00Z",
+      "precision": "Month",
+      "precision_abbrev": "M",
+      "precise": false,
+      "status": "To Be Determined",
+      "status_abbrev": "TBD",
+      "confirmed": false,
+      "confirmation_label": "Tentative",
+      "pad": "Unknown Pad",
+      "pad_abbrev": "Unknown Pad",
+      "pad_latitude": "28.458",
+      "pad_longitude": "-80.528",
+      "site": "florida",
+      "site_name": "Florida",
+      "location_name": "Cape Canaveral SFS, FL, USA",
+      "landing": null,
+      "landing_type": "",
+      "landing_location": null,
+      "landing_abbrev": null,
+      "landing_detail": null,
+      "landing_success": null,
+      "booster": "Unknown F9",
+      "booster_flights": null,
+      "landing_stages": [
+        {
+          "type": null,
+          "type_name": null,
+          "location": null,
+          "abbrev": null,
+          "detail": null,
+          "attempt": null,
+          "success": null,
+          "booster": "Unknown F9",
+          "booster_flights": null,
+          "flight_number": null
+        }
+      ],
+      "orbit": "Geostationary Transfer Orbit",
+      "mission_type": "Communications",
+      "description": "SICRAL 3A and 3B are next generation communication satellites for the Italian Ministry of Defence, providing UHF and SHF communications services in replacement of SICRAL 2 and adding Ka-band capacities. One of the satellites will provide UHF and SHF band communications, while the other carries a Ka-band payload. These 2 geostationary satellites will provide confidential strategic and tactical communications, to support defense missions both in Italy and abroad, as well as supporting security, public rescue and civil protection services. The new SICRAL 3 system is designed to meet Italian defense communications and interoperability requirements.",
+      "spacex_url": null,
+      "webcast_url": null,
+      "webcast_live": false,
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+      "last_updated": "2026-03-16T21:05:42Z",
+      "kind": "upcoming"
     }
   ],
   "recent": [
@@ -3562,7 +3562,7 @@
   "counts": {
     "upcoming": 50,
     "recent": 20,
-    "upcoming_vandenberg": 15,
+    "upcoming_vandenberg": 14,
     "recent_vandenberg": 15
   }
 }
