@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:48:11Z",
+  "generated_at": "2026-12-18T21:46:20Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -102,21 +102,21 @@
       "landing_type": "Autonomous Spaceport Drone Ship",
       "landing_location": "Of Course I Still Love You",
       "landing_abbrev": "OCISLY",
-      "landing_detail": "The Falcon 9 first stage B1081 will land on ASDS OCISLY after its 30th flight.",
+      "landing_detail": "The Falcon 9 first stage B1095 will land on ASDS OCISLY after its 10th flight.",
       "landing_success": null,
-      "booster": "B1081",
-      "booster_flights": 29,
+      "booster": "B1095",
+      "booster_flights": 9,
       "landing_stages": [
         {
           "type": "ASDS",
           "type_name": "Autonomous Spaceport Drone Ship",
           "location": "Of Course I Still Love You",
           "abbrev": "OCISLY",
-          "detail": "The Falcon 9 first stage B1081 will land on ASDS OCISLY after its 30th flight.",
+          "detail": "The Falcon 9 first stage B1095 will land on ASDS OCISLY after its 10th flight.",
           "attempt": true,
           "success": null,
-          "booster": "B1081",
-          "booster_flights": 29,
+          "booster": "B1095",
+          "booster_flights": 9,
           "flight_number": 30
         }
       ],
@@ -127,7 +127,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-      "last_updated": "2026-12-18T16:54:42Z",
+      "last_updated": "2026-12-18T21:44:07Z",
       "kind": "upcoming"
     },
     {
@@ -212,21 +212,21 @@
       "landing_type": "Autonomous Spaceport Drone Ship",
       "landing_location": "Of Course I Still Love You",
       "landing_abbrev": "OCISLY",
-      "landing_detail": "The Falcon 9 first stage B1095 will land on ASDS OCISLY after its 10th flight.",
+      "landing_detail": "The Falcon 9 first stage B1097 will land on ASDS OCISLY after its 16th flight.",
       "landing_success": null,
-      "booster": "B1095",
-      "booster_flights": 9,
+      "booster": "B1097",
+      "booster_flights": 15,
       "landing_stages": [
         {
           "type": "ASDS",
           "type_name": "Autonomous Spaceport Drone Ship",
           "location": "Of Course I Still Love You",
           "abbrev": "OCISLY",
-          "detail": "The Falcon 9 first stage B1095 will land on ASDS OCISLY after its 10th flight.",
+          "detail": "The Falcon 9 first stage B1097 will land on ASDS OCISLY after its 16th flight.",
           "attempt": true,
           "success": null,
-          "booster": "B1095",
-          "booster_flights": 9,
+          "booster": "B1097",
+          "booster_flights": 15,
           "flight_number": 10
         }
       ],
@@ -237,7 +237,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-      "last_updated": "2026-12-18T18:27:28Z",
+      "last_updated": "2026-12-18T21:44:36Z",
       "kind": "upcoming"
     },
     {
