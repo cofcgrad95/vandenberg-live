@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:48:08Z",
+  "generated_at": "2026-12-19T17:40:26Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -32,8 +32,8 @@
       "precision": "Minute",
       "precision_abbrev": "MIN",
       "precise": true,
-      "status": "Launch in Flight",
-      "status_abbrev": "In Flight",
+      "status": "Launch Successful",
+      "status_abbrev": "Success",
       "confirmed": true,
       "confirmation_label": "SpaceX-listed",
       "pad": "Space Launch Complex 40",
@@ -50,7 +50,7 @@
       "landing_detail": "The Falcon 9 1st stage B1080 has landed on ASDS ASOG after its 30th flight.",
       "landing_success": true,
       "booster": "B1080",
-      "booster_flights": 29,
+      "booster_flights": 30,
       "landing_stages": [
         {
           "type": "ASDS",
@@ -61,7 +61,7 @@
           "attempt": true,
           "success": true,
           "booster": "B1080",
-          "booster_flights": 29,
+          "booster_flights": 30,
           "flight_number": 30
         }
       ],
@@ -72,7 +72,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2LPQLRpKyvnjvj",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "last_updated": "2026-12-19T11:40:12Z",
+      "last_updated": "2026-12-19T17:06:24Z",
       "kind": "upcoming"
     },
     {
@@ -366,10 +366,10 @@
       "status_abbrev": "TBD",
       "confirmed": false,
       "confirmation_label": "Tentative",
-      "pad": "Unknown Pad",
-      "pad_abbrev": "Unknown Pad",
-      "pad_latitude": "28.458",
-      "pad_longitude": "-80.528",
+      "pad": "Space Launch Complex 40",
+      "pad_abbrev": "SLC-40",
+      "pad_latitude": "28.56194122",
+      "pad_longitude": "-80.57735736",
       "site": "florida",
       "site_name": "Florida",
       "location_name": "Cape Canaveral SFS, FL, USA",
@@ -389,7 +389,49 @@
       "webcast_url": null,
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "last_updated": "2026-11-29T17:22:58Z",
+      "last_updated": "2026-12-19T16:58:31Z",
+      "kind": "upcoming"
+    },
+    {
+      "id": "602dd99f-c8da-43cb-b984-424ce57a50de",
+      "slug": "falcon-9-block-5-amazon-leo-lf-06",
+      "name": "Amazon Leo (LF-06)",
+      "full_name": "Falcon 9 Block 5 | Amazon Leo (LF-06)",
+      "vehicle": "Falcon 9 Block 5",
+      "net": "2027-01-31T00:00:00Z",
+      "window_start": "2027-01-31T00:00:00Z",
+      "window_end": "2027-01-31T00:00:00Z",
+      "precision": "Month",
+      "precision_abbrev": "M",
+      "precise": false,
+      "status": "To Be Determined",
+      "status_abbrev": "TBD",
+      "confirmed": false,
+      "confirmation_label": "Tentative",
+      "pad": "Space Launch Complex 40",
+      "pad_abbrev": "SLC-40",
+      "pad_latitude": "28.56194122",
+      "pad_longitude": "-80.57735736",
+      "site": "florida",
+      "site_name": "Florida",
+      "location_name": "Cape Canaveral SFS, FL, USA",
+      "landing": null,
+      "landing_type": null,
+      "landing_location": null,
+      "landing_abbrev": null,
+      "landing_detail": null,
+      "landing_success": null,
+      "booster": null,
+      "booster_flights": null,
+      "landing_stages": [],
+      "orbit": "Low Earth Orbit",
+      "mission_type": "Communications",
+      "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
+      "spacex_url": null,
+      "webcast_url": null,
+      "webcast_live": false,
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+      "last_updated": "2026-12-19T16:57:39Z",
       "kind": "upcoming"
     },
     {
@@ -2413,61 +2455,6 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
       "last_updated": "2025-09-19T14:14:28Z",
       "kind": "upcoming"
-    },
-    {
-      "id": "a831a433-f60c-4229-864c-b1b0429b1890",
-      "slug": "falcon-9-block-5-transporter-21-dedicated-sso-ride",
-      "name": "Transporter 21 (Dedicated SSO Rideshare)",
-      "full_name": "Falcon 9 Block 5 | Transporter 21 (Dedicated SSO Rideshare)",
-      "vehicle": "Falcon 9 Block 5",
-      "net": "2027-10-31T00:00:00Z",
-      "window_start": "2027-10-31T00:00:00Z",
-      "window_end": "2027-10-31T00:00:00Z",
-      "precision": "Month",
-      "precision_abbrev": "M",
-      "precise": false,
-      "status": "To Be Determined",
-      "status_abbrev": "TBD",
-      "confirmed": false,
-      "confirmation_label": "Tentative",
-      "pad": "Space Launch Complex 4E",
-      "pad_abbrev": "SLC-4E",
-      "pad_latitude": "34.632",
-      "pad_longitude": "-120.611",
-      "site": "vandenberg",
-      "site_name": "Vandenberg SFB",
-      "location_name": "Vandenberg SFB, CA, USA",
-      "landing": null,
-      "landing_type": "",
-      "landing_location": null,
-      "landing_abbrev": null,
-      "landing_detail": null,
-      "landing_success": null,
-      "booster": "Unknown F9",
-      "booster_flights": null,
-      "landing_stages": [
-        {
-          "type": null,
-          "type_name": null,
-          "location": null,
-          "abbrev": null,
-          "detail": null,
-          "attempt": null,
-          "success": null,
-          "booster": "Unknown F9",
-          "booster_flights": null,
-          "flight_number": null
-        }
-      ],
-      "orbit": "Sun-Synchronous Orbit",
-      "mission_type": "Dedicated Rideshare",
-      "description": "Dedicated rideshare flight to a sun-synchronous orbit with dozens of small microsatellites and nanosatellites for commercial and government customers.",
-      "spacex_url": null,
-      "webcast_url": null,
-      "webcast_live": false,
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "last_updated": "2026-09-30T06:42:53Z",
-      "kind": "upcoming"
     }
   ],
   "recent": [
@@ -2483,8 +2470,8 @@
       "precision": "Minute",
       "precision_abbrev": "MIN",
       "precise": true,
-      "status": "Launch in Flight",
-      "status_abbrev": "In Flight",
+      "status": "Launch Successful",
+      "status_abbrev": "Success",
       "confirmed": true,
       "confirmation_label": "SpaceX-listed",
       "pad": "Space Launch Complex 40",
@@ -2501,7 +2488,7 @@
       "landing_detail": "The Falcon 9 1st stage B1080 has landed on ASDS ASOG after its 30th flight.",
       "landing_success": true,
       "booster": "B1080",
-      "booster_flights": 29,
+      "booster_flights": 30,
       "landing_stages": [
         {
           "type": "ASDS",
@@ -2512,7 +2499,7 @@
           "attempt": true,
           "success": true,
           "booster": "B1080",
-          "booster_flights": 29,
+          "booster_flights": 30,
           "flight_number": 30
         }
       ],
@@ -2523,7 +2510,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2LPQLRpKyvnjvj",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "last_updated": "2026-12-19T11:40:12Z",
+      "last_updated": "2026-12-19T17:06:24Z",
       "kind": "recent"
     },
     {
@@ -3575,7 +3562,7 @@
   "counts": {
     "upcoming": 50,
     "recent": 20,
-    "upcoming_vandenberg": 16,
+    "upcoming_vandenberg": 15,
     "recent_vandenberg": 15
   }
 }
