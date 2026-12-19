@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:47:29Z",
+  "generated_at": "2026-12-19T10:43:14Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -26,7 +26,7 @@
       "name": "Amazon Leo (LF-04)",
       "full_name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
       "vehicle": "Falcon 9 Block 5",
-      "net": "2026-12-19T10:52:00Z",
+      "net": "2026-12-19T11:18:00Z",
       "window_start": "2026-12-19T08:54:00Z",
       "window_end": "2026-12-19T11:18:00Z",
       "precision": "Minute",
@@ -72,7 +72,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2LPQLRpKyvnjvj",
       "webcast_live": true,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "last_updated": "2026-12-19T08:51:31Z",
+      "last_updated": "2026-12-19T10:36:38Z",
       "kind": "upcoming"
     },
     {
