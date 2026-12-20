@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:47:59Z",
+  "generated_at": "2026-12-20T21:02:53Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -26,16 +26,16 @@
       "name": "Starlink Group 31-3 (Starship Flight 16)",
       "full_name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
       "vehicle": "Starship V3",
-      "net": "2026-12-20T21:01:29Z",
-      "window_start": "2026-12-20T21:00:00Z",
-      "window_end": "2026-12-20T22:15:00Z",
-      "precision": "Second",
-      "precision_abbrev": "SEC",
+      "net": "2026-12-21T21:00:00Z",
+      "window_start": "2026-12-21T21:00:00Z",
+      "window_end": "2026-12-21T22:15:00Z",
+      "precision": "Minute",
+      "precision_abbrev": "MIN",
       "precise": true,
-      "status": "Go for Launch",
-      "status_abbrev": "Go",
-      "confirmed": true,
-      "confirmation_label": "SpaceX-listed",
+      "status": "To Be Confirmed",
+      "status_abbrev": "TBC",
+      "confirmed": false,
+      "confirmation_label": "Tentative",
       "pad": "Orbital Launch Pad 2",
       "pad_abbrev": "Orbital Launch Pad 2",
       "pad_latitude": "25.99677",
@@ -72,7 +72,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2MELkbklKBlopK",
       "webcast_live": true,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
-      "last_updated": "2026-12-20T19:02:29Z",
+      "last_updated": "2026-12-20T21:01:36Z",
       "kind": "upcoming"
     },
     {
@@ -127,7 +127,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-      "last_updated": "2026-12-20T16:57:20Z",
+      "last_updated": "2026-12-20T20:02:13Z",
       "kind": "upcoming"
     },
     {
