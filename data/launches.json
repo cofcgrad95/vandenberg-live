@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:15:43Z",
+  "generated_at": "2026-12-21T14:17:33Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -26,11 +26,11 @@
       "name": "Starlink Group 31-3 (Starship Flight 16)",
       "full_name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
       "vehicle": "Starship V3",
-      "net": "2026-12-21T21:00:00Z",
+      "net": "2026-12-21T21:01:35Z",
       "window_start": "2026-12-21T21:00:00Z",
       "window_end": "2026-12-21T22:15:00Z",
-      "precision": "Minute",
-      "precision_abbrev": "MIN",
+      "precision": "Second",
+      "precision_abbrev": "SEC",
       "precise": true,
       "status": "Go for Launch",
       "status_abbrev": "Go",
@@ -72,7 +72,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2MELkbklKBlopK",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
-      "last_updated": "2026-12-20T22:10:21Z",
+      "last_updated": "2026-12-21T13:40:59Z",
       "kind": "upcoming"
     },
     {
