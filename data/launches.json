@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:53:32Z",
+  "generated_at": "2026-12-22T19:57:15Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -32,8 +32,8 @@
       "precision": "Second",
       "precision_abbrev": "SEC",
       "precise": true,
-      "status": "Launch in Flight",
-      "status_abbrev": "In Flight",
+      "status": "Launch Successful",
+      "status_abbrev": "Success",
       "confirmed": true,
       "confirmation_label": "SpaceX-listed",
       "pad": "Orbital Launch Pad 2",
@@ -50,7 +50,7 @@
       "landing_detail": "The Super Heavy Booster 23 has returned back to the launch site at Starbase.",
       "landing_success": true,
       "booster": "Booster 23",
-      "booster_flights": 0,
+      "booster_flights": 1,
       "landing_stages": [
         {
           "type": "RTLS",
@@ -61,7 +61,7 @@
           "attempt": true,
           "success": true,
           "booster": "Booster 23",
-          "booster_flights": 0,
+          "booster_flights": 1,
           "flight_number": 1
         }
       ],
@@ -72,7 +72,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2YRrVkRznZoApm",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
-      "last_updated": "2026-12-22T14:46:48Z",
+      "last_updated": "2026-12-22T19:51:54Z",
       "kind": "upcoming"
     },
     {
@@ -2470,8 +2470,8 @@
       "precision": "Second",
       "precision_abbrev": "SEC",
       "precise": true,
-      "status": "Launch in Flight",
-      "status_abbrev": "In Flight",
+      "status": "Launch Successful",
+      "status_abbrev": "Success",
       "confirmed": true,
       "confirmation_label": "SpaceX-listed",
       "pad": "Orbital Launch Pad 2",
@@ -2488,7 +2488,7 @@
       "landing_detail": "The Super Heavy Booster 23 has returned back to the launch site at Starbase.",
       "landing_success": true,
       "booster": "Booster 23",
-      "booster_flights": 0,
+      "booster_flights": 1,
       "landing_stages": [
         {
           "type": "RTLS",
@@ -2499,7 +2499,7 @@
           "attempt": true,
           "success": true,
           "booster": "Booster 23",
-          "booster_flights": 0,
+          "booster_flights": 1,
           "flight_number": 1
         }
       ],
@@ -2510,7 +2510,7 @@
       "webcast_url": "https://x.com/i/broadcasts/2YRrVkRznZoApm",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
-      "last_updated": "2026-12-22T14:46:48Z",
+      "last_updated": "2026-12-22T19:51:54Z",
       "kind": "recent"
     },
     {
