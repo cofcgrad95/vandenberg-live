@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:46:57Z",
+  "generated_at": "2026-12-25T22:56:18Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -26,11 +26,11 @@
       "name": "Starlink Group 15-21",
       "full_name": "Falcon 9 Block 5 | Starlink Group 15-21",
       "vehicle": "Falcon 9 Block 5",
-      "net": "2026-12-26T19:18:00Z",
+      "net": "2026-12-26T20:00:00Z",
       "window_start": "2026-12-26T19:18:00Z",
       "window_end": "2026-12-26T23:18:00Z",
-      "precision": "Minute",
-      "precision_abbrev": "MIN",
+      "precision": "Second",
+      "precision_abbrev": "SEC",
       "precise": true,
       "status": "Go for Launch",
       "status_abbrev": "Go",
@@ -72,7 +72,7 @@
       "webcast_url": "https://www.youtube.com/watch?v=usLQWdGPMII",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-      "last_updated": "2026-12-25T06:50:18Z",
+      "last_updated": "2026-12-25T20:56:31Z",
       "kind": "upcoming"
     },
     {
