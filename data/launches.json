@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:48:12Z",
+  "generated_at": "2026-12-27T23:55:26Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -20,61 +20,6 @@
     "Visibility from Rosamond or Moorpark, CA is never promised."
   ],
   "upcoming": [
-    {
-      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-      "slug": "falcon-9-block-5-starlink-group-15-21",
-      "name": "Starlink Group 15-21",
-      "full_name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "vehicle": "Falcon 9 Block 5",
-      "net": "2026-12-26T22:28:02Z",
-      "window_start": "2026-12-26T19:18:00Z",
-      "window_end": "2026-12-26T23:18:00Z",
-      "precision": "Second",
-      "precision_abbrev": "SEC",
-      "precise": true,
-      "status": "Launch Successful",
-      "status_abbrev": "Success",
-      "confirmed": true,
-      "confirmation_label": "SpaceX-listed",
-      "pad": "Space Launch Complex 4E",
-      "pad_abbrev": "SLC-4E",
-      "pad_latitude": "34.632",
-      "pad_longitude": "-120.611",
-      "site": "vandenberg",
-      "site_name": "Vandenberg SFB",
-      "location_name": "Vandenberg SFB, CA, USA",
-      "landing": "OCISLY droneship",
-      "landing_type": "Autonomous Spaceport Drone Ship",
-      "landing_location": "Of Course I Still Love You",
-      "landing_abbrev": "OCISLY",
-      "landing_detail": "The Falcon 9 first stage B1095 has landed on ASDS OCISLY after its 10th flight.",
-      "landing_success": true,
-      "booster": "B1095",
-      "booster_flights": 10,
-      "landing_stages": [
-        {
-          "type": "ASDS",
-          "type_name": "Autonomous Spaceport Drone Ship",
-          "location": "Of Course I Still Love You",
-          "abbrev": "OCISLY",
-          "detail": "The Falcon 9 first stage B1095 has landed on ASDS OCISLY after its 10th flight.",
-          "attempt": true,
-          "success": true,
-          "booster": "B1095",
-          "booster_flights": 10,
-          "flight_number": 10
-        }
-      ],
-      "orbit": "Low Earth Orbit",
-      "mission_type": "Communications",
-      "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-      "spacex_url": "https://www.spacex.com/launches/sl-15-21",
-      "webcast_url": "https://x.com/i/broadcasts/2LPEklXbaRzaPX",
-      "webcast_live": false,
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-      "last_updated": "2026-12-26T23:58:59Z",
-      "kind": "upcoming"
-    },
     {
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
       "slug": "falcon-9-block-5-ussf-494",
@@ -2507,6 +2452,48 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20210525170218.jpeg",
       "last_updated": "2026-12-26T17:40:40Z",
       "kind": "upcoming"
+    },
+    {
+      "id": "387aadc6-68ca-4090-9be7-d57603ad7c79",
+      "slug": "falcon-9-block-5-blue-ghost-lunar-lander-mission-2",
+      "name": "Blue Ghost Lunar Lander Mission 2",
+      "full_name": "Falcon 9 Block 5 | Blue Ghost Lunar Lander Mission 2",
+      "vehicle": "Falcon 9 Block 5",
+      "net": "2027-12-31T00:00:00Z",
+      "window_start": "2027-12-31T00:00:00Z",
+      "window_end": "2027-12-31T00:00:00Z",
+      "precision": "Year",
+      "precision_abbrev": "Y",
+      "precise": false,
+      "status": "To Be Determined",
+      "status_abbrev": "TBD",
+      "confirmed": false,
+      "confirmation_label": "Tentative",
+      "pad": "Unknown Pad",
+      "pad_abbrev": "Unknown Pad",
+      "pad_latitude": "28.458",
+      "pad_longitude": "-80.528",
+      "site": "florida",
+      "site_name": "Florida",
+      "location_name": "Cape Canaveral SFS, FL, USA",
+      "landing": null,
+      "landing_type": null,
+      "landing_location": null,
+      "landing_abbrev": null,
+      "landing_detail": null,
+      "landing_success": null,
+      "booster": null,
+      "booster_flights": null,
+      "landing_stages": [],
+      "orbit": "Lunar Orbit",
+      "mission_type": "Lunar Exploration",
+      "description": "2nd lunar lander developed by Firefly Aerospace. The Blue Ghost lander will be of a new two-stage version utilizing an Elytra Dark transfer vehicle to place it and the European Space Agency's Lunar Pathfinder experimental communication satellite into Lunar orbit.\r\n\r\nThe lander will land on the far side of the Moon with 2 NASA payloads:\r\n\r\n* Lunar Surface Electromagnetics Experiment (LuSEE-Night)\r\n* User Terminal (UT)",
+      "spacex_url": null,
+      "webcast_url": null,
+      "webcast_live": false,
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+      "last_updated": "2026-08-15T05:16:27Z",
+      "kind": "upcoming"
     }
   ],
   "recent": [
@@ -3614,7 +3601,7 @@
   "counts": {
     "upcoming": 50,
     "recent": 20,
-    "upcoming_vandenberg": 16,
+    "upcoming_vandenberg": 15,
     "recent_vandenberg": 15
   }
 }
