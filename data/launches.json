@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:50:36Z",
+  "generated_at": "2026-12-29T01:55:06Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -822,12 +822,12 @@
       ],
       "orbit": "Lunar Orbit",
       "mission_type": "Lunar Exploration",
-      "description": "This is the third mission to the Moon for Intuitive Machines with its Nova-C lunar lander. It is to deliver 130 kg of payloads to the lunar surface. This mission also includes a rideshare possibility due to available excess capacity on the launch vehicle.",
+      "description": "This is the third mission to the Moon for Intuitive Machines with its Nova-C lunar lander. It is to deliver 130 kg of payloads to the lunar surface.\r\n\r\nThe launch will also carry Altus-1, Intuitive Machines' first lunar data‑relay satellite designed to relay data between Earth and landers on the Moon's surface. It will also carry 3 NASA payloads.",
       "spacex_url": null,
       "webcast_url": null,
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "last_updated": "2026-08-13T20:57:20Z",
+      "last_updated": "2026-12-28T21:02:15Z",
       "kind": "upcoming"
     },
     {
