@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:38:52Z",
+  "generated_at": "2027-01-02T06:17:57Z",
   "timezone": "America/Los_Angeles",
   "sources": [
     {
@@ -212,22 +212,22 @@
       "landing_type": "Return to Launch Site",
       "landing_location": "Landing Zone 4",
       "landing_abbrev": "LZ-4",
-      "landing_detail": "The Falcon 9 first stage B1088 will land on Landing Zone 4 after its 22nd flight.",
+      "landing_detail": "The Falcon 9 first stage B1093 will land on Landing Zone 4 after its 20th flight.",
       "landing_success": null,
-      "booster": "B1088",
-      "booster_flights": 21,
+      "booster": "B1093",
+      "booster_flights": 19,
       "landing_stages": [
         {
           "type": "RTLS",
           "type_name": "Return to Launch Site",
           "location": "Landing Zone 4",
           "abbrev": "LZ-4",
-          "detail": "The Falcon 9 first stage B1088 will land on Landing Zone 4 after its 22nd flight.",
+          "detail": "The Falcon 9 first stage B1093 will land on Landing Zone 4 after its 20th flight.",
           "attempt": true,
           "success": null,
-          "booster": "B1088",
-          "booster_flights": 21,
-          "flight_number": 22
+          "booster": "B1093",
+          "booster_flights": 19,
+          "flight_number": 20
         }
       ],
       "orbit": "Low Earth Orbit",
@@ -237,7 +237,7 @@
       "webcast_url": "https://www.youtube.com/watch?v=ebi99gdATvY",
       "webcast_live": false,
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg",
-      "last_updated": "2026-12-29T20:33:23Z",
+      "last_updated": "2027-01-02T01:02:11Z",
       "kind": "upcoming"
     },
     {
